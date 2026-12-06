@@ -1,0 +1,509 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#153e35">
+  <meta name="description" content="اطلس ایده‌های فیزیک روزمره؛ ۲۸۸ ایده برای شورت‌های علمی و بدون چهره، در ۱۲ دسته با طرح صحنه و روایت.">
+  <title>پشتِ اتفاق‌ها — اطلس ایده‌های فیزیک روزمره</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+  <style>
+    :root{--bg:#f6f7f1;--paper:#fff;--ink:#18382f;--muted:#617269;--line:#dfe5da;--green:#153e35;--lime:#d8f379;--radius:24px;--font:'Vazirmatn',Tahoma,sans-serif}
+    *{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:100px}body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--font);font-weight:600;line-height:1.9;-webkit-font-smoothing:antialiased}button,input{font:inherit}button,a,input,summary{-webkit-tap-highlight-color:transparent}button{cursor:pointer}a{color:inherit;text-decoration:none}button:disabled{cursor:default;opacity:.45}button:focus-visible,a:focus-visible,input:focus-visible,summary:focus-visible{outline:3px solid #4e8570;outline-offset:5px}button{color:inherit}svg{display:block;flex-shrink:0}button svg{pointer-events:none}[hidden]{display:none!important}.wrap{width:min(1256px,calc(100% - 64px));margin-inline:auto}.muted{color:var(--muted)}.black,h1,h2,h3,h4,strong{font-weight:900}.icon{width:21px;height:21px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}.skip{position:fixed;top:-90px;right:24px;z-index:99;background:var(--lime);padding:10px 18px;border-radius:12px}.skip:focus{top:12px}.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap}
+    .topbar{position:sticky;top:0;z-index:20;background:rgba(246,247,241,.94);backdrop-filter:blur(18px);border-bottom:1px solid var(--line)}.nav{height:87px;display:flex;align-items:center;justify-content:space-between;gap:24px}.brand{display:flex;align-items:center;gap:11px}.brand-mark{width:44px;height:44px;border-radius:15px;background:var(--green);color:var(--lime);display:grid;place-items:center;transform:rotate(-6deg)}.brand-mark svg{transform:rotate(6deg);width:28px;height:28px}.brand-title{display:block;font-size:21px;font-weight:900;line-height:1.6}.brand small{display:block;font-size:10px;letter-spacing:.3px;color:var(--muted);font-weight:600}.nav-links{display:flex;align-items:center;gap:28px;font-size:13px;font-weight:800}.nav-links a:first-child{display:flex;gap:8px;align-items:center}.nav-links a:first-child::before{content:'';width:6px;height:6px;border-radius:50%;background:#719645}.nav-links a:hover{color:#548140}.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;border:1px solid transparent;border-radius:13px;padding:12px 19px;min-height:47px;font-size:12px;font-weight:900;transition:transform .2s,background .2s}.btn:hover{transform:translateY(-2px)}.btn-dark{background:var(--green);color:#fff}.btn-dark:hover{background:#235648}.btn-lime{background:var(--lime);color:var(--green)}.btn-light{background:var(--paper);border-color:var(--line)}.btn-light:hover{background:#edf2e7}.badge-count{background:var(--lime);color:var(--green);padding:0 7px;min-width:23px;border-radius:7px;line-height:24px;font-size:11px}.nav-save{padding:9px 14px;background:transparent;border-color:#d7dfcf;font-size:12px}.nav-save .icon{width:18px;height:18px}
+    .hero{display:grid;grid-template-columns:1.08fr 1fr;gap:62px;align-items:center;padding-block:66px 56px}.eyebrow{display:flex;align-items:center;gap:9px;font-size:11px;font-weight:800;color:#4b6b56;letter-spacing:.2px}.eyebrow span{width:24px;height:1px;background:#849778}.hero h1{font-size:clamp(42px,4.7vw,68px);line-height:1.58;letter-spacing:-2px;margin:15px 0 15px}.hero h1 .highlight{position:relative;display:inline-block;isolation:isolate;white-space:nowrap}.hero h1 .highlight:after{content:'';position:absolute;z-index:-1;background:var(--lime);height:28%;bottom:13%;right:-4px;left:-4px;transform:rotate(-2deg);border-radius:3px}.hero-copy>p{max-width:465px;margin:0;font-size:13px;line-height:2.3;color:var(--muted)}.hero-actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:27px}.hero-stats{display:flex;gap:30px;padding-top:30px;margin-top:32px;border-top:1px solid var(--line)}.stat{display:flex;flex-direction:column;gap:0}.stat strong{font-size:27px;letter-spacing:-1px;line-height:1.5}.stat small{font-size:10px;color:var(--muted)}.stat+.stat{padding-right:26px;border-right:1px solid var(--line)}
+    .hero-art{position:relative;padding:0 0 22px 18px}.lab-card{position:relative;overflow:hidden;background:var(--green);border-radius:29px;min-height:419px;isolation:isolate;box-shadow:-12px 13px 0 #e6ebdf}.lab-card:before{content:'';position:absolute;inset:0;z-index:-1;background-image:radial-gradient(#aac8a426 .7px,transparent .7px);background-size:17px 17px}.lab-header{display:flex;align-items:center;justify-content:space-between;padding:22px 25px;color:#dce9d0;font-size:9px;letter-spacing:1.5px;direction:ltr}.lab-header .live{display:flex;align-items:center;gap:7px;letter-spacing:0;direction:rtl;font-size:10px}.live:before{content:'';height:6px;width:6px;border-radius:50%;background:var(--lime);box-shadow:0 0 0 4px #d8f37914}.lab-svg{width:100%;height:271px}.orbit-line{transform-origin:235px 140px;animation:orbit 27s linear infinite}.hover-ball{animation:bob 5s ease-in-out infinite}.hero-question{position:absolute;bottom:0;left:0;right:31px;padding:16px 19px;border-radius:16px;background:#fffdf5;box-shadow:0 8px 32px #18382f13;display:flex;gap:13px;align-items:center;border:1px solid #e4e8dc}.hero-question .question-icon{width:42px;height:42px;border-radius:12px;display:grid;place-items:center;flex-shrink:0;background:#fce8de;color:#bb6247}.hero-question small{display:block;font-size:9px;color:var(--muted);margin-bottom:1px}.hero-question strong{display:block;font-size:13px;line-height:1.9}.hero-question button{border:0;background:var(--green);color:#fff;padding:11px;border-radius:11px;margin-inline-start:auto}.lab-foot{padding:1px 25px 30px;color:#b9d1bc;font-size:10px;text-align:center}.orbit-tag{position:absolute;background:#eef4da;border:1px solid #dfe8ce;padding:6px 10px;border-radius:9px;font-size:10px;font-weight:900;left:-11px;top:95px;transform:rotate(-7deg);color:#31513b}.orbit-tag .tiny-dot{display:inline-block;width:5px;height:5px;background:#8cab4e;border-radius:50%;margin-left:5px}
+    .start-note{display:flex;align-items:center;gap:18px;border-block:1px solid var(--line);padding-block:22px;margin-bottom:53px}.start-note .note-icon{width:40px;height:40px;display:grid;place-items:center;border-radius:13px;background:#e7eddc;flex-shrink:0}.start-note strong{font-size:12px}.start-note p{margin:0;font-size:11px;color:var(--muted)}.start-note .note-end{margin-inline-start:auto;font-size:10px;font-weight:800;display:flex;gap:8px;align-items:center;white-space:nowrap}.note-end span{width:26px;height:26px;display:grid;place-items:center;border:1px solid #cbd7bd;border-radius:50%}
+    .catalog{padding-bottom:55px}.section-head{display:flex;align-items:flex-end;justify-content:space-between;gap:24px;margin-bottom:25px}.section-kicker{font-size:10px;color:var(--muted);font-weight:700;display:flex;gap:8px;align-items:center}.section-kicker:before{content:'';height:6px;width:6px;border:1px solid #71956c;border-radius:2px}.section-head h2{font-size:29px;letter-spacing:-.7px;line-height:1.6;margin:7px 0 4px}.section-head p{margin:0;font-size:11px;color:var(--muted)}.section-index{font-size:10px;letter-spacing:1px;color:#7e8a79;direction:ltr;font-weight:800;padding-bottom:5px}.toolbar{display:flex;align-items:center;gap:17px;margin-block:27px 22px}.searchbox{position:relative;display:flex;align-items:center;gap:11px;background:var(--paper);border:1px solid var(--line);border-radius:13px;min-width:290px;flex:1;padding:0 16px;height:51px}.searchbox>.icon{color:#7d8e7f;width:19px}.searchbox input{width:100%;border:0;outline:none;background:transparent;font-size:11px;color:var(--ink);padding:12px 0;min-width:0}.searchbox:focus-within{border-color:#809b61;box-shadow:0 0 0 3px #d8f37955}.searchbox input:focus-visible{outline:none}.searchbox input::placeholder{color:#899587}.searchbox kbd{border:1px solid #e0e6da;border-radius:5px;padding:0 7px;line-height:24px;color:#8b9587;font-size:12px;background:#fafbf7}.clear-search{background:none;border:0;padding:3px;color:var(--muted);display:grid;place-items:center}.filter-chips{display:flex;gap:6px;flex-wrap:wrap;align-items:center}.chip{border:1px solid var(--line);background:transparent;border-radius:10px;padding:8px 13px;font-size:10px;font-weight:800;min-height:37px;white-space:nowrap}.chip:hover{border-color:#92aa7d}.chip.active{background:var(--green);color:#fff;border-color:var(--green)}.results-line{display:flex;align-items:center;justify-content:space-between;font-size:10px;color:var(--muted);margin-bottom:17px}.results-line strong{color:var(--ink)}.results-line .hint{display:flex;align-items:center;gap:6px}.results-line .hint .icon{width:14px;height:14px}
+    .category-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:19px}.category-card{position:relative;display:flex;flex-direction:column;align-items:stretch;text-align:right;border:1px solid var(--line);background:var(--paper);border-radius:var(--radius);padding:25px 25px 0;min-height:288px;overflow:hidden;transition:transform .25s,box-shadow .25s,border-color .25s;color:var(--ink)}.category-card:hover{transform:translateY(-6px);box-shadow:0 15px 28px #153e350c;border-color:var(--accent)}.category-card:before{content:'';position:absolute;width:100px;height:100px;background:var(--tint);border-radius:50%;inset-inline-end:-50px;top:-53px;opacity:.7;transition:transform .3s}.category-card:hover:before{transform:scale(1.8)}.category-top{display:flex;align-items:center;justify-content:space-between;margin-bottom:16px;gap:12px}.category-symbol{width:49px;height:49px;display:grid;place-items:center;border-radius:15px;background:var(--tint);color:var(--accent)}.category-symbol .icon{width:27px;height:27px;stroke-width:1.5}.category-number{font-size:11px;font-weight:800;color:#92a08f;align-self:flex-start;line-height:1.7;position:relative}.category-card h3{font-size:18px;margin:0 0 6px;letter-spacing:-.4px}.category-card p{font-size:10px;line-height:2;color:var(--muted);margin:0;min-height:40px}.category-top .recommended{margin-inline-start:auto;font-size:8px;line-height:20px;padding:1px 7px;background:#eaf5d0;border:1px solid #d9e9ba;border-radius:6px;color:#506532;font-weight:800}.category-tags{display:flex;gap:5px;flex-wrap:wrap;padding-block:14px 19px}.category-tags span{font-size:8px;border:1px solid #e8ece2;padding:1px 7px;border-radius:5px;color:#72806d;font-weight:700;background:#fcfdf9}.category-bottom{display:flex;align-items:center;justify-content:space-between;margin-top:auto;border-top:1px solid #eaf0e3;padding-block:14px;color:#6e8067;font-size:9px}.category-bottom strong{color:var(--ink);font-size:14px;margin-left:4px}.category-arrow{display:flex;align-items:center;gap:5px;font-size:9px;font-weight:800;color:var(--accent)}.category-arrow .icon{width:16px;height:16px;transition:transform .2s}.category-card:hover .category-arrow .icon{transform:translateX(-4px)}.empty{grid-column:1/-1;text-align:center;padding:50px 20px;border:1px dashed #cdd8bf;border-radius:20px;background:#fffdf6}.empty svg{margin:0 auto 10px;color:#7a9363;width:35px;height:35px}.empty h3{font-size:16px}.empty p{font-size:11px;color:var(--muted)}.empty .btn{margin-top:12px}
+    .workflow{border-radius:27px;background:#eaf0e0;border:1px solid #dce5cf;padding:31px 34px;margin-block:4px 55px;display:grid;grid-template-columns:1fr 2.1fr;gap:40px;align-items:center}.workflow-intro .section-kicker{font-size:9px}.workflow-intro h2{font-size:23px;line-height:1.7;margin:9px 0}.workflow-intro p{color:#66765d;font-size:10px;margin:0;line-height:2}.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:22px}.step-num{font-size:11px;display:flex;gap:10px;align-items:center;color:#6a8258;font-weight:900;margin-bottom:11px}.step-num:after{content:'';height:1px;background:#cfdbbe;flex:1}.step h3{font-size:12px;margin:0 0 5px}.step p{font-size:9px;margin:0;color:#6f7f65;line-height:2}.bottom-banner{display:flex;justify-content:space-between;align-items:center;gap:22px;margin-bottom:44px}.bottom-banner h3{margin:0 0 3px;font-size:17px}.bottom-banner p{margin:0;font-size:10px;color:var(--muted)}.footer{border-top:1px solid var(--line);padding-block:24px 27px;display:flex;align-items:center;justify-content:space-between;gap:20px;font-size:9px;color:#7c8975}.footer .footer-brand{font-size:14px;font-weight:900;color:var(--ink)}.footer-left{display:flex;gap:14px;align-items:center}.footer-left .dot{width:4px;height:4px;background:#9bae88;border-radius:50%}
+    dialog{border:1px solid #dbe4d0;border-radius:27px;padding:0;background:var(--bg);color:var(--ink);width:min(1110px,calc(100% - 40px));max-height:calc(100dvh - 48px);box-shadow:0 35px 120px #061e3955;overscroll-behavior:contain}dialog::backdrop{background:#102e2a85;backdrop-filter:blur(7px)}body.modal-open{overflow:hidden}.dialog-top{position:sticky;top:0;z-index:3;background:var(--bg);border-bottom:1px solid var(--line);padding:23px 28px 19px}.dialog-topline{display:flex;align-items:center;justify-content:space-between;gap:15px}.dialog-heading{display:flex;gap:15px;align-items:center;min-width:0}.dialog-heading .category-symbol{width:47px;height:47px;flex-shrink:0}.dialog-heading small{display:block;color:var(--muted);font-size:9px}.dialog-heading h2{font-size:22px;line-height:1.8;margin:0;letter-spacing:-.5px}.close-btn{width:37px;height:37px;border:1px solid #d8e0d0;border-radius:11px;display:grid;place-items:center;background:#fff;flex-shrink:0}.dialog-desc{font-size:10px;color:var(--muted);margin:11px 0 14px;line-height:2}.dialog-tools{display:flex;gap:10px;align-items:center;flex-wrap:wrap}.dialog-tools .searchbox{min-width:170px;height:43px;border-radius:10px}.dialog-tools .btn{min-height:43px;padding:7px 13px;font-size:10px}.dialog-body{padding:24px 28px 29px}.dialog-body-head{display:flex;justify-content:space-between;gap:10px;font-size:9px;color:var(--muted);margin-bottom:16px}.idea-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.idea-card{border:1px solid var(--line);background:#fff;border-radius:18px;overflow:hidden;scroll-margin-top:230px;transition:border-color .2s,box-shadow .2s;min-width:0}.idea-card.spotlight{border-color:#93ab4f;box-shadow:0 0 0 4px #d8f3796b}.idea-main{padding:18px 19px 15px}.idea-top{display:flex;align-items:center;justify-content:space-between;font-size:8px;color:#7f8e77;margin-bottom:9px;gap:10px}.idea-style{font-size:8px;line-height:23px;padding:0 7px;border-radius:6px;background:#f0f4e9;color:#617653;direction:ltr;white-space:nowrap}.idea-card h3{font-size:14px;line-height:2;margin:0 0 8px;letter-spacing:-.25px}.idea-concept{color:#6b7f61;font-size:9px;margin:0 0 10px}.idea-scene{color:#73816d;font-size:10px;line-height:2.15;margin:0;min-height:44px}.idea-actions{display:flex;align-items:center;gap:6px;margin-top:15px}.idea-actions button{display:inline-flex;align-items:center;justify-content:center;gap:5px;padding:6px 9px;border:1px solid #e0e7d8;border-radius:8px;background:#fff;font-size:9px;font-weight:800;min-height:33px}.idea-actions .icon{width:14px;height:14px}.idea-actions .save-btn[aria-pressed=true]{background:#e6f3c5;border-color:#cfe49f;color:#3b5a22}.save-btn[aria-pressed=true] .icon{fill:currentColor;stroke-width:1.2}.idea-time{margin-inline-start:auto;color:#8b9783;font-size:8px;white-space:nowrap}.idea-detail{border-top:1px solid #e9eee2;background:#fafcf6}.idea-detail summary{padding:11px 19px;cursor:pointer;font-size:9px;font-weight:800;list-style:none;display:flex;justify-content:space-between;align-items:center}.idea-detail summary::-webkit-details-marker{display:none}.idea-detail summary:after{content:'+';font-size:17px;font-weight:400;color:#69815a;line-height:1}.idea-detail[open] summary:after{content:'−'}.story-content{padding:0 19px 17px}.beat{display:flex;gap:10px;align-items:flex-start;padding-top:11px;border-top:1px solid #e4ebda;margin-top:10px}.beat b{background:#eaf0e0;min-width:37px;border-radius:5px;text-align:center;font-size:8px;color:#5e7450;line-height:23px;direction:ltr}.beat span{font-size:9px;line-height:2;color:#607258}.beat strong{font-size:9px;color:var(--ink)}.brief-foot{margin-top:14px;padding:10px;border-radius:8px;background:#eef4e4;font-size:8px;color:#6a7d5c;line-height:2}.dialog-footer{padding:16px 28px;border-top:1px solid var(--line);font-size:9px;background:#edf2e7;color:#718166;display:flex;justify-content:space-between;gap:20px;align-items:center}.dialog-footer a{color:#32583e;font-weight:800;white-space:nowrap}.toast{position:fixed;bottom:25px;left:50%;transform:translate(-50%,20px);z-index:100;background:var(--green);color:#fff;border:1px solid #5f8064;padding:12px 20px;border-radius:12px;font-size:11px;box-shadow:0 10px 35px #153e3526;opacity:0;pointer-events:none;transition:opacity .2s,transform .2s;max-width:calc(100% - 32px);text-align:center;min-width:200px}.toast.visible{opacity:1;transform:translate(-50%,0)}.favorite-empty{padding:50px 20px}.nojs{background:#fff0cd;border:1px solid #efce8c;padding:20px;border-radius:15px;margin:20px;color:#654a16;font-size:13px}.copy-fallback{width:100%;min-height:130px;border:1px solid var(--line);padding:12px;direction:rtl;font:11px var(--font);border-radius:10px;resize:vertical}.copy-fallback-label{display:block;font-size:10px;margin:15px 0 7px}
+    @keyframes orbit{to{transform:rotate(360deg)}}@keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}@media(min-width:1500px){.hero{padding-top:80px;gap:90px}.hero h1{font-size:69px}.lab-card{min-height:443px}.lab-svg{height:295px}}
+    @media(max-width:1050px){.hero{gap:30px;padding-top:45px}.hero h1{font-size:48px}.nav-links{gap:17px}.toolbar{align-items:stretch;flex-direction:column;gap:12px}.searchbox{min-width:0}.category-card{padding:21px 21px 0}.workflow{grid-template-columns:1fr;gap:23px}.workflow-intro p{max-width:550px}.steps{gap:28px}.hero-stats{gap:20px}.stat+.stat{padding-right:19px}}
+    @media(max-width:760px){.wrap{width:calc(100% - 40px)}.nav{height:73px;gap:10px}.nav-links{display:none}.brand-title{font-size:19px}.brand small{font-size:9px}.brand-mark{height:39px;width:39px;border-radius:12px}.nav-save{padding:7px 10px;min-height:39px;font-size:10px}.nav-save .icon{width:16px}.hero{grid-template-columns:1fr;gap:35px;padding-block:32px 37px}.hero h1{font-size:51px;letter-spacing:-1.5px;line-height:1.55;max-width:560px}.hero-copy>p{max-width:100%;font-size:12px}.hero-stats{margin-top:25px;padding-top:22px;justify-content:space-between;gap:15px;max-width:440px}.stat+.stat{padding-right:25px}.stat strong{font-size:25px}.stat small{font-size:9px}.hero-art{width:min(100%,490px);margin:auto;padding-left:13px;padding-bottom:17px}.lab-card{min-height:355px}.lab-svg{height:226px}.lab-foot{padding-bottom:25px}.lab-header{padding:17px 20px}.hero-question{right:20px;padding:13px}.hero-question strong{font-size:12px}.hero-question .question-icon{width:36px;height:36px}.orbit-tag{left:-4px;top:84px}.start-note{margin-bottom:37px;padding-block:18px;gap:11px}.start-note .note-end{display:none}.start-note strong{font-size:11px}.start-note p{font-size:10px}.section-head h2{font-size:25px}.section-head{gap:12px}.section-index{font-size:8px}.section-head p{font-size:10px}.category-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:13px}.category-card{padding:20px 18px 0;min-height:291px}.category-card h3{font-size:16px}.category-card p{font-size:9px}.category-symbol{height:44px;width:44px;border-radius:12px}.category-top .recommended{font-size:7px;padding-inline:5px}.category-bottom{font-size:8px;gap:5px}.category-arrow{font-size:8px}.results-line .hint{display:none}.workflow{padding:24px;margin-bottom:30px}.steps{grid-template-columns:repeat(2,1fr);gap:22px 25px}.bottom-banner{align-items:flex-start}.bottom-banner h3{font-size:14px}.bottom-banner p{font-size:9px}.bottom-banner .btn{font-size:10px;white-space:nowrap;padding:10px 12px}.footer{align-items:flex-start;flex-direction:column;gap:9px;padding-block:20px}.footer-left{flex-wrap:wrap;gap:9px}dialog{width:calc(100% - 20px);max-height:calc(100dvh - 20px);border-radius:20px}.dialog-top{padding:17px 17px 15px}.dialog-heading{gap:10px}.dialog-heading h2{font-size:18px}.dialog-heading small{font-size:8px}.dialog-heading .category-symbol{width:39px;height:39px;border-radius:11px}.dialog-desc{font-size:9px;line-height:2;margin-block:10px}.dialog-tools{gap:7px}.dialog-tools .btn{font-size:9px;padding-inline:10px}.dialog-body{padding:17px}.idea-grid{gap:12px}.idea-main{padding:16px}.idea-card h3{font-size:13px}.idea-detail summary{padding-inline:16px}.story-content{padding-inline:16px}.idea-actions button{font-size:8px;padding:5px 7px}.idea-time{font-size:7px}.dialog-footer{padding:14px 17px;font-size:8px}.dialog-footer a{font-size:8px}.dialog-body-head{font-size:8px}.dialog-tools .searchbox{flex-basis:100%}}
+    @media(max-width:480px){.wrap{width:calc(100% - 32px)}.hero h1{font-size:43px;letter-spacing:-1.4px}.hero-actions .btn{font-size:11px;padding-inline:15px}.hero-stats{gap:10px}.stat+.stat{padding-right:18px}.stat strong{font-size:24px}.hero-question strong{font-size:10px}.hero-question{gap:9px;right:13px}.lab-card{min-height:330px}.lab-svg{height:211px}.lab-foot{font-size:9px}.category-grid{grid-template-columns:1fr}.category-card{min-height:260px;padding:22px 23px 0}.category-top{margin-bottom:12px}.category-card h3{font-size:19px}.category-card p{font-size:11px;min-height:0}.category-tags{padding-block:12px 18px}.category-tags span{font-size:9px}.category-bottom{padding-block:13px;font-size:10px}.category-bottom strong{font-size:15px}.category-arrow{font-size:10px}.category-number{font-size:12px}.category-top .recommended{font-size:9px;line-height:22px;padding-inline:8px}.category-symbol{height:47px;width:47px}.section-index{display:none}.filter-chips{gap:5px}.chip{padding:7px 10px;font-size:9px}.searchbox{height:49px;padding-inline:12px}.searchbox input{font-size:10px}.searchbox kbd{display:none}.workflow{padding:23px}.bottom-banner{flex-direction:column;gap:12px}.bottom-banner .btn{width:100%}.idea-grid{grid-template-columns:1fr}.idea-card h3{font-size:14px}.idea-scene{min-height:0}.idea-actions button{font-size:9px}.idea-time{font-size:8px}.dialog-heading h2{font-size:16px}.dialog-heading .category-symbol{width:35px;height:35px}.dialog-heading .category-symbol .icon{width:22px}.dialog-footer{gap:10px;align-items:flex-start}.hero-copy .eyebrow{font-size:10px}.hero-question button{padding:9px}.footer-brand{font-size:13px!important}}
+    @media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important;scroll-behavior:auto!important}html{scroll-behavior:auto}}
+    @media print{.topbar,.hero-art,.hero-actions,.toolbar,.start-note,.workflow,.bottom-banner,.footer,.toast,dialog{display:none!important}.hero{display:block;padding:10px}.hero h1{font-size:30px}.category-grid{display:block}.category-card{break-inside:avoid;min-height:0;margin-bottom:12px}.wrap{width:100%}}
+  </style>
+</head>
+<body>
+  <svg width="0" height="0" aria-hidden="true" style="position:absolute;overflow:hidden"><defs>
+    <symbol id="i-atom" viewBox="0 0 24 24"><ellipse cx="12" cy="12" rx="10" ry="4"/><ellipse cx="12" cy="12" rx="10" ry="4" transform="rotate(60 12 12)"/><ellipse cx="12" cy="12" rx="10" ry="4" transform="rotate(120 12 12)"/><circle cx="12" cy="12" r="1.5" fill="currentColor" stroke="none"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M19 12H5m6-6-6 6 6 6"/></symbol>
+    <symbol id="i-bookmark" viewBox="0 0 24 24"><path d="M6 4a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v17l-6-4-6 4Z"/></symbol>
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 5 5"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="m6 6 12 12M6 18 18 6"/></symbol>
+    <symbol id="i-shuffle" viewBox="0 0 24 24"><path d="M3 7h3c4 0 8 10 12 10h3M3 17h3c2 0 4-3 6-6s4-4 6-4h3m-4-4 4 4-4 4m0 2 4 4-4 4"/></symbol>
+    <symbol id="i-copy" viewBox="0 0 24 24"><rect x="8" y="8" width="12" height="13" rx="2"/><path d="M15 8V5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h3"/></symbol>
+    <symbol id="i-spark" viewBox="0 0 24 24"><path d="m12 2 2.6 7.4L22 12l-7.4 2.6L12 22l-2.6-7.4L2 12l7.4-2.6ZM20 2v4m-2-2h4"/></symbol>
+    <symbol id="i-down" viewBox="0 0 24 24"><path d="M12 3v13m-5-5 5 5 5-5M4 17v4h16v-4"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12 4 4L19 6"/></symbol>
+    <symbol id="i-motion" viewBox="0 0 24 24"><path d="M3 18h18M3 6h5M1 10h5m-3 4h3m4 2 4-12 6 5-5 3"/><circle cx="10" cy="16" r="2"/></symbol>
+    <symbol id="i-light" viewBox="0 0 24 24"><path d="m12 3 9 17H3Zm-11 9h7m8 0 7-5m-7 7 7-1m-6 3 6 4"/></symbol>
+    <symbol id="i-sound" viewBox="0 0 24 24"><path d="M3 9h4l5-5v16l-5-5H3Zm13-1a6 6 0 0 1 0 8m3-11a10 10 0 0 1 0 14"/></symbol>
+    <symbol id="i-thermal" viewBox="0 0 24 24"><path d="M10 14.5V5a3 3 0 0 1 6 0v9.5a5 5 0 1 1-6 0ZM13 8v9m5-10h3m-3 5h3"/><circle cx="13" cy="18" r="1.5"/></symbol>
+    <symbol id="i-fluids" viewBox="0 0 24 24"><path d="M12 2c0 0-7 8-7 12a7 7 0 0 0 14 0c0-4-7-12-7-12ZM8 15a4 4 0 0 0 4 4m-8-7c3-2 5 2 8 0s4 1 7 0"/></symbol>
+    <symbol id="i-electric" viewBox="0 0 24 24"><path d="m14 2-9 12h6l-1 8 9-12h-6Z"/></symbol>
+    <symbol id="i-space" viewBox="0 0 24 24"><circle cx="12" cy="12" r="6"/><ellipse cx="12" cy="12" rx="12" ry="3.2" transform="rotate(-27 12 12)"/><path d="m18 3 1-2m1 5 2-1"/></symbol>
+    <symbol id="i-home" viewBox="0 0 24 24"><path d="m2 11 10-9 10 9M5 9v12h14V9M10 21v-7h4v7"/></symbol>
+    <symbol id="i-transport" viewBox="0 0 24 24"><path d="m4 10 2-6h12l2 6M3 10h18v8H3Zm3 8v3m12-3v3M6 13h2m8 0h2M1 7h3m16 0h3"/></symbol>
+    <symbol id="i-sport" viewBox="0 0 24 24"><circle cx="15" cy="4" r="2"/><path d="m4 7 6 1 4 5 6 2m-9-6 3-1 4 3h4M14 13l-3 5-7 2m7-2 4 3"/></symbol>
+    <symbol id="i-machine" viewBox="0 0 24 24"><path d="m10 2-.7 3-2 .9-2.7-1.5-2 3.4 2.1 2.1V12l-2.1 2.1 2 3.5 2.7-1.5 2 .9.7 3h4l.7-3 2-.9 2.7 1.5 2-3.5-2.1-2.1V9.9l2.1-2.1-2-3.4-2.7 1.5-2-.9-.7-3Z"/><circle cx="12" cy="11" r="3"/></symbol>
+    <symbol id="i-whatif" viewBox="0 0 24 24"><path d="M9 3v6L4 19a2 2 0 0 0 2 3h12a2 2 0 0 0 2-3L15 9V3M7 3h10M7 15h10m-7 4h.01M13 12h.01M14 18h.01"/></symbol>
+  </defs></svg>
+  <a href="#catalog" class="skip">رفتن به دسته‌بندی‌ها</a>
+  <header class="topbar"><nav class="wrap nav" aria-label="ناوبری اصلی">
+    <a class="brand" href="#top" aria-label="پشت اتفاق‌ها؛ صفحهٔ نخست"><span class="brand-mark"><svg class="icon" aria-hidden="true"><use href="#i-atom"/></svg></span><span><span class="brand-title">پشتِ اتفاق‌ها</span><small>اطلس ایده‌های فیزیک روزمره</small></span></a>
+    <div class="nav-links"><a href="#catalog">کشف ایده‌ها</a><a href="#workflow">از ایده تا شورت</a></div>
+    <button class="btn nav-save" data-action="favorites"><svg class="icon" aria-hidden="true"><use href="#i-bookmark"/></svg><span>ذخیره‌های من</span><span class="badge-count" id="savedCount">۰</span></button>
+  </nav></header>
+  <main id="top" class="wrap">
+    <section class="hero" aria-labelledby="heroTitle">
+      <div class="hero-copy"><div class="eyebrow"><span></span>برای شورت‌های علمی، تصویری و بدون چهره</div><h1 id="heroTitle">هر اتفاق ساده،<br>یک <span class="highlight">شورتِ تماشایی.</span></h1><p>از ترمز اتوبوس تا مدار ماه؛ پشتِ چیزهایی که هر روز می‌بینیم، یک داستان فیزیکی پنهان است. دسته‌ات را انتخاب کن و ایدهٔ ویدئوی بعدی‌ات را پیدا کن.</p>
+        <div class="hero-actions"><a href="#catalog" class="btn btn-dark">بریم سراغ ایده‌ها<svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a><button class="btn btn-light" data-action="random"><svg class="icon" aria-hidden="true"><use href="#i-shuffle"/></svg>یک ایده شانسی</button></div>
+        <div class="hero-stats"><div class="stat"><strong id="totalIdeas">۲۸۸</strong><small>ایدهٔ متفاوت برای ساخت</small></div><div class="stat"><strong id="totalCategories">۱۲</strong><small>دستهٔ کاملاً فیزیکی</small></div><div class="stat"><strong>۲۴</strong><small>ایده در هر دسته</small></div></div>
+      </div>
+      <div class="hero-art" aria-label="تصویرسازی مدار، حرکت و نور">
+        <div class="lab-card"><div class="lab-header"><span>EVERYDAY PHYSICS / IDEA LAB</span><span class="live">کنجکاوی روشن است</span></div>
+          <svg class="lab-svg" viewBox="0 0 470 270" role="img" aria-label="یک سیاره، مسیر حرکت توپ و شکست نور در منشور">
+            <defs><radialGradient id="planet"><stop offset="0" stop-color="#efffaf"/><stop offset=".7" stop-color="#cae66e"/><stop offset="1" stop-color="#94b34b"/></radialGradient><linearGradient id="glass" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#8ccab4" stop-opacity=".5"/><stop offset="1" stop-color="#3d7565" stop-opacity=".2"/></linearGradient><linearGradient id="ball"><stop stop-color="#ffb093"/><stop offset="1" stop-color="#d17055"/></linearGradient></defs>
+            <path d="M30 221h410M30 221v-6m41 6v-4m41 4v-4m41 4v-6m41 6v-4m41 4v-4m41 4v-6m41 6v-4m41 4v-4m41 4v-6m41 6v-4" stroke="#547666" stroke-width="1"/>
+            <circle cx="238" cy="124" r="64" fill="none" stroke="#92b486" opacity=".25" stroke-dasharray="3 8"/><circle cx="238" cy="124" r="95" fill="none" stroke="#92b486" opacity=".15"/>
+            <g class="orbit-line"><ellipse cx="235" cy="140" rx="126" ry="42" fill="none" stroke="#c4d6a8" stroke-width="1.1" transform="rotate(-32 235 140)"/><circle cx="341" cy="74" r="5" fill="#ffb18e"/></g>
+            <circle cx="235" cy="124" r="47" fill="url(#planet)"/><path d="M206 89c41 1 66 25 65 50M191 125c24 29 48 35 73 26" stroke="#7d9f3f" fill="none" opacity=".35"/><ellipse cx="235" cy="124" rx="29" ry="47" stroke="#8da84d" opacity=".32" fill="none" transform="rotate(-29 235 124)"/>
+            <path d="M34 192q33-94 66-2t67 0" fill="none" stroke="#dcefa6" stroke-width="1.6" stroke-dasharray="4 5"/><g class="hover-ball"><circle cx="77" cy="145" r="16" fill="url(#ball)"/><circle cx="72" cy="140" r="4" fill="#ffe4c9" opacity=".6"/></g>
+            <path d="m352 140 43 76h-86Z" fill="url(#glass)" stroke="#a9c9b6" stroke-width="1.5"/><path d="m285 178 45 0m17 0 80-24" stroke="#d9ee93" fill="none" stroke-width="2"/><path d="m347 181 80-7" stroke="#91cfc2" stroke-width="2"/><path d="m348 184 79 12" stroke="#f19d80" stroke-width="2"/>
+            <path d="M64 45h24m-12-12v24M386 55h14m-7-7v14M158 47h9m-4.5-4.5v9" stroke="#b7d58d" stroke-width="1.5"/><circle cx="415" cy="116" r="2" fill="#9dbb83"/><circle cx="137" cy="128" r="2" fill="#9dbb83"/>
+            <g fill="#aac4a5" font-family="monospace" font-size="9"><text x="45" y="251">01 / ASK</text><text x="196" y="251">02 / VISUALIZE</text><text x="361" y="251">03 / EXPLAIN</text></g>
+          </svg><div class="lab-foot">یک سؤال ساده. یک تصویر روشن. یک کشف تازه.</div>
+        </div><span class="orbit-tag"><span class="tiny-dot"></span>جهان، از نزدیک جذاب‌تر است</span>
+        <div class="hero-question"><span class="question-icon"><svg class="icon" aria-hidden="true"><use href="#i-light"/></svg></span><span><small>از این سؤال شروع کن</small><strong>چرا قاشق داخل آب شکسته به نظر می‌رسد؟</strong></span><button data-action="featured" aria-label="باز کردن ایدهٔ شکست نور در آب"><svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></button></div>
+      </div>
+    </section>
+    <div class="start-note"><span class="note-icon"><svg class="icon" aria-hidden="true"><use href="#i-spark"/></svg></span><div><strong>لازم نیست از همه‌چیز شروع کنی.</strong><p>یک دسته، سه ایده، یک قالب تصویری. برای پیدا کردن مسیرت همین کافی‌ست.</p></div><div class="note-end"><span>۱</span>انتخاب<span>۲</span>روایت<span>۳</span>ساخت</div></div>
+    <section class="catalog" id="catalog" aria-labelledby="catalogTitle"><div class="section-head"><div><div class="section-kicker">کتابخانهٔ ایده‌ها</div><h2 id="catalogTitle">کدام گوشهٔ جهان را باز کنیم؟</h2><p>روی هر کارت بزن؛ ۲۴ سؤال، صحنه و مسیر روایت منتظر توست.</p></div><span class="section-index">THE CURIOSITY INDEX — 01 / 12</span></div>
+      <div class="toolbar"><div class="searchbox"><svg class="icon" aria-hidden="true"><use href="#i-search"/></svg><label class="sr-only" for="globalSearch">جست‌وجو در تمام دسته‌ها و ایده‌ها</label><input id="globalSearch" type="search" placeholder="دنبال چی می‌گردی؟ مثلاً: آینه، آسانسور، ماه…" autocomplete="off"><button class="clear-search" id="clearGlobal" data-action="clear-search" aria-label="پاک کردن جست‌وجو" hidden><svg class="icon" aria-hidden="true"><use href="#i-close"/></svg></button><kbd aria-hidden="true">/</kbd></div><div class="filter-chips" id="filters" role="group" aria-label="فیلتر دسته‌ها"><button class="chip active" data-filter="all" aria-pressed="true">همهٔ دسته‌ها</button><button class="chip" data-filter="start" aria-pressed="false">مناسب شروع</button><button class="chip" data-filter="deep" aria-pressed="false" dir="ltr">Deep Dive 3D</button><button class="chip" data-filter="inside" aria-pressed="false" dir="ltr">Inside Out</button></div></div>
+      <div class="results-line"><span id="resultCount" aria-live="polite">۱۲ دسته · ۲۸۸ ایده</span><span class="hint"><svg class="icon" aria-hidden="true"><use href="#i-bookmark"/></svg>ایده‌هایی که دوست داری برای بعد نگه دار</span></div><div class="category-grid" id="categoryGrid"></div>
+      <noscript><p class="nojs">برای باز کردن دسته‌ها و دیدن ایده‌ها، جاوااسکریپت مرورگر را فعال کنید.</p></noscript>
+    </section>
+    <section class="workflow" id="workflow" aria-labelledby="workflowTitle"><div class="workflow-intro"><div class="section-kicker">مسیر کوتاهِ تولید</div><h2 id="workflowTitle">یک ایده را بردار.<br>یک داستان دیدنی بساز.</h2><p>قالب را تکرار کن، کشف را نه. هر ویدئو فقط یک سؤال را به یک جواب روشن برساند.</p></div><div class="steps"><div class="step"><div class="step-num">۰۱</div><h3>سؤال را انتخاب کن</h3><p>از یک اتفاق ملموس شروع کن؛ چیزی که بیننده می‌شناسد.</p></div><div class="step"><div class="step-num">۰۲</div><h3>جواب را بررسی کن</h3><p>منبع معتبر پیدا کن و فرض‌های سناریو را مشخص کن.</p></div><div class="step"><div class="step-num">۰۳</div><h3>با تصویر توضیح بده</h3><p>یک صحنهٔ اصلی، چند حرکت دقیق و یک توضیح کوتاه.</p></div><div class="step"><div class="step-num">۰۴</div><h3>دسته‌ای بساز</h3><p>سه متن را آماده کن، بعد سراغ صدا و رندر برو.</p></div></div></section>
+    <section class="bottom-banner"><div><h3>هنوز آن ایدهٔ «خودشه!» را پیدا نکردی؟</h3><p>یک انتخاب شانسی شاید همان سؤال ساده‌ای باشد که دنبالش بودی.</p></div><button class="btn btn-dark" data-action="random"><svg class="icon" aria-hidden="true"><use href="#i-shuffle"/></svg>من را غافلگیر کن</button></section>
+  </main>
+  <footer class="wrap footer"><span class="footer-brand">پشتِ اتفاق‌ها <span class="muted">/</span> از کنجکاوی تا تصویر</span><span class="footer-left"><span>فیزیک روزمره · روایت تصویری · ایده‌های همیشه‌سبز</span><span class="dot"></span><span>ذخیره‌ها روی همین مرورگر می‌مانند</span></span></footer>
+  <dialog id="ideasDialog" aria-labelledby="dialogTitle" aria-describedby="dialogDesc"><div class="dialog-top"><div class="dialog-topline"><div class="dialog-heading"><span id="dialogIcon" class="category-symbol"></span><div><small id="dialogEyebrow">کتابخانهٔ ایده‌ها</small><h2 id="dialogTitle"></h2></div></div><button class="close-btn" data-action="close" aria-label="بستن پنجرهٔ ایده‌ها"><svg class="icon" aria-hidden="true"><use href="#i-close"/></svg></button></div><p class="dialog-desc" id="dialogDesc"></p><div class="dialog-tools"><div class="searchbox"><svg class="icon" aria-hidden="true"><use href="#i-search"/></svg><label class="sr-only" for="dialogSearch">جست‌وجو در ایده‌های این پنجره</label><input type="search" id="dialogSearch" placeholder="جست‌وجو در ایده‌های این دسته…" autocomplete="off"></div><button class="btn btn-light" id="showAllBtn" data-action="show-all" hidden>نمایش همهٔ ایده‌های دسته</button><button class="btn btn-light" id="dialogRandom" data-action="dialog-random"><svg class="icon" aria-hidden="true"><use href="#i-shuffle"/></svg>انتخاب شانسی</button><button class="btn btn-dark" id="exportBtn" data-action="export" hidden><svg class="icon" aria-hidden="true"><use href="#i-down"/></svg>خروجی ایده‌ها</button></div></div><div class="dialog-body"><div class="dialog-body-head"><span id="dialogResult" aria-live="polite"></span><span>جزئیات هر ایده را باز کن و طرح روایت را ببین</span></div><div id="ideaGrid" class="idea-grid"></div><div id="copyFallback" hidden><label class="copy-fallback-label" for="copyText">متن آماده است؛ آن را انتخاب و کپی کن:</label><textarea id="copyText" class="copy-fallback" readonly></textarea></div></div><div class="dialog-footer"><span>این‌ها نقطهٔ شروع روایت‌اند؛ پاسخ علمی و فرض‌ها را پیش از تولید بررسی کن.</span><a href="#" data-action="close">برگشت به دسته‌ها ←</a></div></dialog>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script id="physics-data" type="application/json">
+  [
+    {"id":"motion","title":"حرکت و نیرو","icon":"motion","accent":"#5f7f36","tint":"#edf4d7","description":"چیزهایی که حرکت می‌کنند، می‌ایستند یا تعادل ما را به هم می‌زنند.","tags":["اینرسی","تعادل","تکانه"],"styles":["deep","inside"],"start":true,"ideas":[
+      ["چرا موقع ترمز اتوبوس به جلو پرت می‌شویم؟","اینرسی و تغییر سرعت","اتوبوس را متوقف کن و مسیر بدن و دستگیره را با دو رنگ نشان بده."],
+      ["چرا کشیدن سفره گاهی ظرف‌ها را سر جایشان نگه می‌دارد؟","اینرسی و مدت اثر نیرو","یک میز مجازی را از پهلو نشان بده و دو سرعت متفاوتِ کشیدن سفره را مقایسه کن."],
+      ["چرا سرنشین در پیچ خودرو به بیرون متمایل می‌شود؟","حرکت دایره‌ای و چارچوب مرجع","مسیر خودرو و مسیر تمایل سرنشین را از نمای بالا با هم مقایسه کن."],
+      ["چرا هل دادن چرخ خرید پُر سخت‌تر است؟","جرم و شتاب","دو چرخ خرید را زیر نیروی برابر قرار بده و شتابشان را کنار هم نمایش بده."],
+      ["چطور ایستادن روی یک پا تعادل را سخت می‌کند؟","مرکز جرم و سطح اتکا","جای مرکز جرم و مرز سطح اتکا را زیر یک شخصیت ساده روشن کن."],
+      ["چرا راه رفتن روی طناب با یک میله آسان‌تر می‌شود؟","گشتاور و لختی دورانی","شخصیت روی طناب را با میله و بدون میله نشان بده و چرخش‌ها را آهسته کن."],
+      ["چرا فرفرهٔ در حال چرخش فوراً واژگون نمی‌شود؟","تکانهٔ زاویه‌ای و تقدیم","محور فرفره را رنگی کن و مسیر حرکت آرامِ نوک محور را نشان بده."],
+      ["چرا اسکیت‌باز با جمع کردن دست‌ها تندتر می‌چرخد؟","پایستگی تکانهٔ زاویه‌ای","شعاع دست‌ها و سرعت چرخش را در دو حالت با یک نمای ثابت مقایسه کن."],
+      ["چرا گرفتن توپ با عقب بردن دست نرم‌تر می‌شود؟","ضربه و زمان توقف","توپ یکسان را با دو زمان توقف بگیر و نمودار نیروی کیفی را کنار تصویر بگذار."],
+      ["چرا فرود آمدن با زانوی خم فشار کمتری ایجاد می‌کند؟","مسافت و زمان توقف","یک فرود انیمیشنی را با دو وضعیت زانو، بدون دعوت به انجام آزمایش، مقایسه کن."],
+      ["چرا پرِ سبک و سکه در خلأ با هم می‌افتند؟","گرانش و مقاومت هوا","دو محفظهٔ دارای هوا و خلأ بساز و سقوط پر و سکه را هم‌زمان پخش کن."],
+      ["چرا توپ بولینگ و توپ تنیس روی شیب یکسان رفتار نمی‌کنند؟","غلتش و توزیع جرم","دو جسم را با مشخصات روشن روی یک سطح شیب‌دار مقایسه کن؛ جنس و توزیع جرم را مشخص کن."],
+      ["چرا توپ بعد از برخورد به زمین تا همان ارتفاع برنمی‌گردد؟","انرژی و برخورد ناکشسان","ارتفاع هر جهش را کنار سهمِ انرژیِ تبدیل‌شده به گرما و تغییر شکل نشان بده."],
+      ["چرا آونگ با هر رفت‌وبرگشت کمی آرام‌تر می‌شود؟","میرایی و اتلاف انرژی","مسیر چند رفت‌وبرگشت آونگ را روی هم بینداز و دامنه را علامت بزن."],
+      ["آیا جسم سنگین‌تر همیشه اصطکاک بیشتری دارد؟","نیروی عمودی و مدل اصطکاک","دو جعبه با سطح مشابه را روی میز نشان بده و فرض‌های مقایسه را بنویس."],
+      ["چرا شروعِ کشیدن یک مبل از ادامهٔ آن سخت‌تر است؟","اصطکاک ایستایی و جنبشی","نیروی لازم پیش و پس از شروع حرکت را با یک فنر مجازی نشان بده."],
+      ["چرا چند کتابِ لابه‌لای هم به‌سختی جدا می‌شوند؟","تجمع اصطکاک در تماس‌های متعدد","صفحه‌های دو دفتر را از مقطع باز کن و مسیر نیرو در تماس‌ها را رنگی کن."],
+      ["چرا بومرنگ می‌تواند به سمت پرتاب‌کننده برگردد؟","برا و چرخش","مسیر پرواز و جهت حرکت دو بازوی بومرنگ را در یک شبیه‌سازی آهسته نشان بده."],
+      ["چرا یک تخم‌مرغ خام و پخته یکسان نمی‌چرخند؟","حرکت سیال داخلی و میرایی","داخل تخم‌مرغ را شفاف کن و حرکت محتویات را پس از توقف کوتاه مقایسه کن."],
+      ["چرا سکهٔ در حال چرخش پیش از افتادن صدایش عوض می‌شود؟","چرخش، تماس و میرایی","نقطهٔ تماس سکه با میز را آهسته کن و فاصلهٔ ضربه‌های صوتی را نمایش بده."],
+      ["چرا دستهٔ بلند، باز کردن در را آسان‌تر می‌کند؟","گشتاور و بازوی نیرو","یک در را با نیروهای برابر نزدیک و دور از لولا هل بده."],
+      ["چرا تکیه دادن نردبان زاویهٔ مشخصی می‌خواهد؟","تعادل نیرو و گشتاور","نردبان مجازی را با محل نیروها نشان بده؛ تمرکز بر مدل باشد، نه آموزش استفاده."],
+      ["چرا یک تیرانداز پس از شلیک پس‌زنی حس می‌کند؟","پایستگی تکانه","فقط یک مدل شماتیک از دو جرم جداشونده بساز و جهت تکانه‌ها را نشان بده."],
+      ["چرا موشک در خلأ هم می‌تواند جلو برود؟","تکانه و خروج جرم","گاز خروجی و حرکت موشک را در فضای بدون هوا با پیکان‌های مخالف نمایش بده."]
+    ]},
+    {"id":"light","title":"نور و خطای دید","icon":"light","accent":"#b57a31","tint":"#fff0d9","description":"آینه‌ها، رنگ‌ها و نورهایی که آن‌طور که فکر می‌کنیم رفتار نمی‌کنند.","tags":["شکست نور","رنگ","بازتاب"],"styles":["inside","deep"],"start":true,"ideas":[
+      ["چرا قاشق داخل آب شکسته به نظر می‌رسد؟","شکست نور در مرز دو محیط","پرتو را از قاشق تا چشم دنبال کن و مسیر واقعی را از امتداد ظاهری جدا کن."],
+      ["آینه واقعاً چپ و راست را جابه‌جا می‌کند؟","تقارن و بازتاب","یک شخصیت و سه محورِ جلو، بالا و راست را روبه‌روی آینه نشان بده."],
+      ["چرا آسمان آبی است، اما غروب نارنجی می‌شود؟","پراکندگی نور و طول مسیر","مسیر کوتاه و بلند نور خورشید در جو را در دو نیمهٔ تصویر مقایسه کن."],
+      ["رنگین‌کمان چرا شکل کمان دارد؟","شکست، بازتاب داخلی و زاویهٔ دید","یک قطره را بزرگ کن و بعد مجموعهٔ قطره‌های مناسب برای یک چشم را روشن کن."],
+      ["چرا کف استخر کم‌عمق‌تر از واقعیت دیده می‌شود؟","عمق ظاهری","پرتوهای کف استخر را تا چشم امتداد بده و عمق واقعی و ظاهری را علامت بزن."],
+      ["چرا جادهٔ داغ شبیه سطح آب دیده می‌شود؟","سراب و تغییر ضریب شکست هوا","لایه‌های هوا را از کنار نمایش بده و مسیر خمیدهٔ نور را دنبال کن."],
+      ["چرا حباب صابون رنگ‌های متحرک دارد؟","تداخل در لایهٔ نازک","مقطع حباب را بزرگ کن و دو بازتاب از لایهٔ نازک را با هم نشان بده."],
+      ["چرا یک CD زیر نور رنگی می‌شود؟","پراش و شیارهای ریز","از نمای عادی دیسک به شیارهای ریز و مسیر نورهای جداشده زوم کن."],
+      ["چرا سایه گاهی لبهٔ نرم و گاهی لبهٔ تیز دارد؟","اندازهٔ منبع نور و نیم‌سایه","یک جسم ثابت را با چراغ نقطه‌ای و منبع بزرگ روشن کن."],
+      ["چرا دو سایه با یکدیگر هم‌پوشانی پیدا می‌کنند؟","چند منبع نور و انسداد پرتو","دو چراغ رنگی و یک جسم را از بالا و روبه‌رو هم‌زمان نشان بده."],
+      ["چرا عدسی ذره‌بین گاهی تصویر را وارونه می‌کند؟","کانون و تشکیل تصویر","فاصلهٔ جسم از عدسی را عوض کن و دو پرتو اصلی را دنبال کن."],
+      ["چرا دوربین به چشم انسان شبیه است؟","عدسی، دیافراگم و صفحهٔ تصویر","مقطع چشم و دوربین را در دو قاب هم‌اندازه نمایش بده."],
+      ["عینک آفتابی پلاریزه چطور برقِ آب را کم می‌کند؟","قطبش نور بازتابی","جهت نوسان نور را با یک شبکهٔ ساده و چرخش فیلتر نشان بده."],
+      ["چرا فیبر نوری نور را در پیچ‌ها نگه می‌دارد؟","بازتاب کلی داخلی","یک فیبر خمیده را برش بزن و مسیر پرتو را داخل هسته دنبال کن."],
+      ["چرا الماس با شیشهٔ معمولی یکسان برق نمی‌زند؟","ضریب شکست و هندسهٔ تراش","دو جسم تراش‌خورده را با نور ورودی برابر و مشخصات متفاوت مقایسه کن."],
+      ["چرا قرمز، سبز و آبیِ صفحه‌نمایش سفید می‌سازند؟","ترکیب افزایشی رنگ","سه زیرپیکسل را بزرگ کن و روشنایی آن‌ها را مستقل تغییر بده."],
+      ["چرا ترکیب رنگِ نقاشی با نور متفاوت است؟","ترکیب کاهشی و افزایشی","یک سمت نورهای رنگی و سمت دیگر رنگ‌دانه‌ها را ترکیب کن."],
+      ["چرا ماه در عکس موبایل کوچک‌تر از انتظار ماست؟","زاویهٔ دید و فاصلهٔ کانونی","قاب‌های دوربین با فاصله‌های کانونی متفاوت را روی یک منظره قرار بده."],
+      ["چرا ستاره‌ها چشمک می‌زنند؟","آشفتگی جو و شکست نور","نور ستاره را از لایه‌های متلاطم هوا عبور بده و نقطهٔ دیده‌شده را جابه‌جا کن."],
+      ["چرا نور قرمز در آب عمیق کمتر دیده می‌شود؟","جذب وابسته به طول موج","یک جسم رنگی را در مدل عمق‌های مختلف آب با نور طبیعی مقایسه کن."],
+      ["چرا نوشتهٔ روی شیشهٔ بخارگرفته ظاهر می‌شود؟","پراکندگی نور از قطره‌ها","از سطح شیشه به قطره‌های ریز زوم کن و مسیر نور را در دو ناحیه نشان بده."],
+      ["چرا پرتو لیزر در مه دیده می‌شود؟","پراکندگی نور به سمت چشم","همان پرتو را در هوای پاک و محیط دارای قطره‌های مه نمایش بده."],
+      ["چرا آینهٔ محدب میدان دید بیشتری دارد؟","هندسهٔ بازتاب روی سطح خمیده","میدان دید یک آینهٔ تخت و محدب را با پیکان‌های نور مقایسه کن."],
+      ["چرا تصویرِ پشت لیوان آب می‌تواند برعکس شود؟","عدسی استوانه‌ای و شکست نور","یک پیکان را پشت لیوان ببر و فاصله‌ها و مسیر پرتوها را مرحله‌ای نمایش بده."]
+    ]},
+    {"id":"sound","title":"صدا و ارتعاش","icon":"sound","accent":"#8366a3","tint":"#f0e9f8","description":"از پژواک حمام تا صدای هدفون؛ موج‌هایی که نمی‌بینیم اما حس می‌کنیم.","tags":["موج","تشدید","فرکانس"],"styles":["inside","deep"],"start":false,"ideas":[
+      ["چرا صدای خودمان در فایل ضبط‌شده غریبه است؟","هدایت هوا و استخوان","دو مسیر رسیدن صدا به گوش را هنگام صحبت و پخش ضبط‌شده نشان بده."],
+      ["چرا در حمام صدا پرتر شنیده می‌شود؟","بازتاب صوت و زمان واخنش","موج‌ها را بین دیوارهای سخت و اتاقِ دارای پرده مقایسه کن."],
+      ["چرا آمبولانس هنگام عبور صدایش عوض می‌شود؟","اثر دوپلر","فاصلهٔ جبهه‌های موج را جلو و پشت منبع متحرک نشان بده."],
+      ["چرا در فضا نمی‌شود انفجار را مثل فیلم‌ها شنید؟","نیاز موج صوتی به محیط","دو فضانورد و یک موج را در هوا و خلأ با مرز مشخص مقایسه کن."],
+      ["چرا سیم کوتاهِ گیتار صدای زیرتری دارد؟","طولِ مرتعش و فرکانس","گره‌ها و شکم‌های یک سیم را با کوتاه شدن طول فعال نمایش بده."],
+      ["چرا بطری‌های آب با فوت کردن نُت‌های مختلف می‌سازند؟","تشدید ستون هوا","سطح آب و حجم هوای چند بطری را در مقطع نشان بده."],
+      ["چرا صدای ضربه به بطری با فوت کردن در آن فرق دارد؟","مدهای ارتعاشی متفاوت","یک بطری را در دو حالت تحریک کن و بخشِ مرتعش غالب را رنگی کن."],
+      ["هدفون حذف نویز چگونه صدای بیرون را کم می‌کند؟","تداخل و کنترل فعال صوت","موج نویز و موج اصلاحی را پیش از رسیدن به گوش روی هم قرار بده."],
+      ["چرا پشت دیوار هم صدای بم را می‌شنویم؟","انتقال، طول موج و پراش","موج‌های زیر و بم را در برخورد با دیوار و لبهٔ در مقایسه کن."],
+      ["چرا از صدای دو گوش جهت را تشخیص می‌دهیم؟","اختلاف زمان و شدت رسیدن صوت","یک صدا را به دو گوش برسان و تأخیرهای کوچک را بزرگ‌نمایی کن."],
+      ["چرا صدای رعد بعد از برق می‌رسد؟","سرعت انتشار نور و صوت","دو نشانگر نور و صدا را از محل یک رویداد تا بیننده دنبال کن."],
+      ["چرا پل با قدم‌های هماهنگ می‌تواند به نوسان بیفتد؟","تحریک دوره‌ای و تشدید","یک پل مدل را با دو الگوی قدم‌زدن شبیه‌سازی کن و محدودیت مدل را بنویس."],
+      ["چرا لیوان خالی و پُر یک صدا ندارند؟","بارگذاری جرمی و ارتعاش","شکل ارتعاش دو لیوان یکسان را با حجم آب متفاوت نشان بده."],
+      ["چرا دست زدن در بعضی راهروها صدای عجیبی دارد؟","بازتاب‌های تکراری و هندسه","پرتوهای صوتی را در یک راهروی باریک تا شنونده دنبال کن."],
+      ["چرا صدای ضبط‌شده در سرعت بالاتر زیر می‌شود؟","سرعت پخش و فرکانس","یک موجِ زمانی را فشرده کن و طول کلیپ و تعداد نوسان در ثانیه را نشان بده."],
+      ["چرا بال زدن پشه و مگس صداهای متفاوتی دارد؟","نرخِ تحریک و بسامد صوت","حرکت بال‌ها را آهسته و موجِ شنیداری را در کنار آن نمایش بده."],
+      ["چرا گوش‌گیر همهٔ صداها را یکسان کم نمی‌کند؟","وابستگیِ تضعیف به فرکانس","سه موج با بسامد مختلف را از یک مانع ساده عبور بده."],
+      ["چرا یک اتاق خالی پژواک بیشتری دارد؟","جذب و بازتاب صوت","قبل و بعد از اضافه شدن فرش و مبلمان را با موج‌های رنگی نشان بده."],
+      ["چرا زیر آب صدا را متفاوت می‌شنویم؟","انتشار صوت و مسیر رسیدن به گوش","مسیر انتقال صوت در هوا و آب را مقایسه کن؛ سرعت و حس شنیداری را جدا کن."],
+      ["چطور سونوگرافی از صدا تصویر می‌سازد؟","بازتاب فراصوت و زمان رفت‌وبرگشت","پالس‌ها را از مبدل تا مرز دو ماده و بازگشتشان دنبال کن؛ فقط سازوکار فیزیکی."],
+      ["آیا صدای دیوار صوتی فقط هنگام عبور از سرعت صوت ساخته می‌شود؟","موج ضربه‌ای و مخروط ماخ","مخروط موج را پشت جسم متحرک نشان بده و عبورش از کنار ناظر را آهسته کن."],
+      ["چرا دو نُت نزدیک صدای ضربان‌دار می‌دهند؟","پدیدهٔ ضربان و برهم‌نهی","دو موج با بسامد نزدیک را جمع کن و تغییر دامنه را نشان بده."],
+      ["چرا بلندگوی کوچک در پخشِ بیس محدود است؟","طول موج، جابه‌جایی هوا و طراحی","حرکت دیافراگم و حجم هوای جابه‌جاشده را در دو بلندگو مقایسه کن."],
+      ["چرا میکروفن نزدیک بلندگو سوت می‌کشد؟","بازخورد و تقویت حلقه‌ای","مسیر صدا از بلندگو به میکروفن و بازگشت تقویت‌شده را به شکل حلقه نشان بده."]
+    ]},
+    {"id":"thermal","title":"گرما و تغییر حالت","icon":"thermal","accent":"#c16b50","tint":"#feebe2","description":"چرا بعضی چیزها زود داغ می‌شوند و بعضی با گرما غافلگیرمان می‌کنند؟","tags":["دما","انتقال گرما","تبخیر"],"styles":["inside","deep"],"start":true,"ideas":[
+      ["چرا فلز از چوبِ هم‌دما سردتر حس می‌شود؟","رسانش و شار گرما","دو دستِ مدل را روی چوب و فلز قرار بده و مسیر خروج گرما را نشان بده."],
+      ["چرا باد پنکه احساس خنکی می‌دهد؟","همرفت و تبخیر","جریان هوا و لایهٔ گرم کنار پوست را بدون توصیهٔ پزشکی نمایش بده."],
+      ["چرا عرق کردن به خنک شدن کمک می‌کند؟","گرمای نهان تبخیر","مولکول‌های جداشونده از قطره را در یک مدل ساده نشان بده."],
+      ["چرا آب در ارتفاع زیاد، در دمای پایین‌تری می‌جوشد؟","فشار محیط و نقطهٔ جوش","دو ظرف آب را در سطح دریا و ارتفاع با فشارهای مشخص مقایسه کن."],
+      ["چرا بخار داغ می‌تواند گرمای زیادی منتقل کند؟","میعان و گرمای نهان","بخار را به قطره تبدیل کن و انتقال انرژی هنگام تغییر حالت را نمایش بده."],
+      ["چرا دمای یخِ در حال ذوب می‌تواند ثابت بماند؟","انرژیِ تغییر حالت","دماسنج را کنار ذراتِ در حال تغییر آرایش نشان بده؛ فشار و خلوص را مشخص کن."],
+      ["آیا آب داغ همیشه زودتر از آب سرد یخ می‌زند؟","اثر امپمبا و شرایط آزمایش","دو ظرف با برچسبِ دما، تبخیر و شرایط اولیه بساز و ادعای «همیشه» را به سؤال بکش."],
+      ["چرا درزهای پل در گرما اهمیت پیدا می‌کنند؟","انبساط گرمایی","یک پل را در دو دمای متفاوت نمایش بده و تغییر طول را بزرگ‌نمایی کن."],
+      ["چرا درِ فلزی شیشهٔ مربا با گرما آسان‌تر باز می‌شود؟","انبساط متفاوت مواد","مقطع رزوه‌ها را نشان بده و تغییر ابعاد نسبی را با مقیاسِ اغراق‌شده توضیح بده."],
+      ["چرا پتو به‌خودی‌خود گرما تولید نمی‌کند؟","عایق‌کاری و کاهش انتقال گرما","دو جسم گرم را با پوشش و بی‌پوشش مقایسه کن و مسیر خروج انرژی را نمایش بده."],
+      ["چرا چای در نعلبکی سریع‌تر خنک می‌شود؟","سطح تبادل و تبخیر","حجم برابر مایع را در دو ظرف متفاوت بریز و سطح آزاد را رنگی کن."],
+      ["چرا یخ روی آب می‌ماند؟","چگالی و ساختار جامد آب","از ظرف آب به آرایش شماتیک مولکول‌های یخ زوم کن."],
+      ["چرا نمک روی یخ، فرایند ذوب را عوض می‌کند؟","کاهش نقطهٔ انجماد","دو سطح یخ را با حضور و نبود محلول نمک در شرایط یکسان نمایش بده."],
+      ["چرا داخل خودرو زیر آفتاب خیلی گرم می‌شود؟","جذب تابش و محدود شدن تبادل هوا","ورود نور، گرم شدن سطوح و مسیر خروج انرژی را جداگانه نشان بده."],
+      ["چرا شنِ ساحل از آب سریع‌تر داغ می‌شود؟","ظرفیت گرمایی و اختلاط","انرژی تابشی برابر را روی مدل شن و آب اعمال کن و عوامل مؤثر را برچسب بزن."],
+      ["چرا شیشه با تغییر ناگهانی دما ممکن است ترک بخورد؟","تنش گرمایی و انبساط نامساوی","دما و تغییر طول لایهٔ داخلی و بیرونی یک لیوان را در انیمیشن مقایسه کن."],
+      ["چرا هوای گرم بالا می‌رود؟","انبساط، چگالی و شناوری","بستهٔ هوای گرم را در هوای اطراف نشان بده و نیروها را مشخص کن."],
+      ["چرا داخل فلاسک دیوارهٔ دوتایی دارد؟","رسانش، همرفت و تابش","فلاسک را برش بزن و نقش هر لایه در کاهش انتقال انرژی را نشان بده."],
+      ["چرا روی لیوان سرد قطره جمع می‌شود؟","نقطهٔ شبنم و میعان","بخارِ آب هوا را کنار سطح سرد نشان بده؛ مسیر نشت از داخل را حذف کن."],
+      ["چرا یخ خشک بدون حوضچهٔ آب ناپدید می‌شود؟","تصعید و نمودار فاز","مسیر جامد به گاز را روی نمودار سادهٔ فشار و دما دنبال کن."],
+      ["چرا لباس خیس در هوای مرطوب دیرتر خشک می‌شود؟","تبخیر و رطوبت نسبی","دو فضای مرطوب و خشک را با پارچه‌های یکسان و جریان هوای مشخص مقایسه کن."],
+      ["چرا پشت یخچال گرم است، وقتی داخلش سرد می‌شود؟","انتقال گرما و کارِ کمپرسور","یک چرخهٔ رنگی از داخل سرد تا پشت گرم یخچال نمایش بده."],
+      ["چرا لباس تیره زیر آفتاب بیشتر گرم می‌شود؟","جذب تابش و ویژگی سطح","دو پارچهٔ هم‌جنس و متفاوت در رنگ را زیر تابش یکسان مقایسه کن."],
+      ["چرا دماسنج قدیمی با بالا رفتن مایع دما را نشان می‌دهد؟","انبساط مایع و مقیاس‌گذاری","مخزن و لولهٔ باریک دماسنج را با تغییر دما بزرگ‌نمایی کن."]
+    ]},
+    {"id":"fluids","title":"آب، هوا و فشار","icon":"fluids","accent":"#3887a5","tint":"#e3f2fa","description":"دنیای جریان‌ها، قطره‌ها و فشارهایی که بی‌سروصدا کار می‌کنند.","tags":["شناوری","جریان","کشش سطحی"],"styles":["deep","inside"],"start":false,"ideas":[
+      ["چرا کشتی فولادی غرق نمی‌شود، اما میخ غرق می‌شود؟","شناوری و چگالی میانگین","فولاد با جرم مشخص را به دو شکلِ میخ و بدنهٔ توخالی نشان بده."],
+      ["چرا گوشمان با پایین رفتن در آب فشار حس می‌کند؟","فشار هیدروستاتیک","ستون‌های آب با عمق متفاوت و نیرو بر یک پردهٔ مدل را نمایش بده."],
+      ["چرا قطرهٔ آب اغلب گرد می‌شود؟","کشش سطحی و کمینه شدن سطح","چند شکل قطره را با حجم یکسان نمایش بده و سطح آن‌ها را مقایسه کن."],
+      ["چرا آب از زیر دستمال کاغذی بالا می‌رود؟","موئینگی و ترشوندگی","فضاهای ریز بین الیاف را بزرگ کن و جبههٔ خیس شدن را دنبال کن."],
+      ["چرا بعضی حشرات روی آب راه می‌روند؟","کشش سطحی و توزیع نیرو","فرورفتگی سطح آب زیر پاهای حشره را از نمای نزدیک نشان بده."],
+      ["چرا بادکنک هلیومی بالا می‌رود؟","شناوری در گازها","وزن بادکنک و وزن هوای جابه‌جا‌شده را با دو پیکان مقایسه کن."],
+      ["چرا بادکنک معمولی با رها کردن به پرواز درمی‌آید؟","خروج هوا و تکانه","جهت جریان خروجی و مسیر بی‌قاعدهٔ بادکنک را در مدل نشان بده."],
+      ["نی نوشیدنی واقعاً مایع را می‌کشد؟","اختلاف فشار و فشار جو","مقطع لیوان و نی را با فشار داخل و خارج مشخص کن."],
+      ["چرا بطریِ دربسته آب را پیوسته خالی نمی‌کند؟","ورود هوا و تعادل فشار","بطری وارونه را شفاف کن و حباب‌های هوای ورودی را دنبال کن."],
+      ["چرا سوراخ پایین بطری آب را دورتر پرتاب می‌کند؟","فشار و سرعت خروج","سه سوراخ با ارتفاع مشخص و مسیر جت‌های آب را از کنار نشان بده."],
+      ["چرا جت آبِ شیر هنگام سقوط باریک‌تر می‌شود؟","پیوستگی و افزایش سرعت","چند مقطع از جریان را با سرعت و مساحت نسبی برچسب بزن."],
+      ["چرا هواپیما با حرکت در هوا نیروی بالابر می‌گیرد؟","توزیع فشار و انحراف جریان","خطوط جریان و فشار دو سمت بال را با زاویهٔ حملهٔ روشن نمایش بده."],
+      ["چرا پردهٔ حمام گاهی به داخل کشیده می‌شود؟","جریان هوا و اختلاف فشار","چند سازوکار محتمل را روی مدل حمام نشان بده و شرایط هرکدام را مشخص کن."],
+      ["چرا توپ پینگ‌پنگ در جریان هوا معلق می‌ماند؟","نیروی پسا و پایداری در جریان","توپ را در یک جریان کنترل‌شده با پیکان نیرو و انحراف کوچک نمایش بده."],
+      ["چرا توپ فوتبال کات‌دار منحرف می‌شود؟","چرخش و اثر مگنوس","مسیر جریانِ دو سوی توپ و جهت چرخش را از بالا نشان بده."],
+      ["چرا چتر نجات سرعت سقوط را کم می‌کند؟","پسا و سرعت حدی","یک جسم یکسان را با دو سطح چتر مقایسه کن؛ مقیاس نیروها را تغییر بده."],
+      ["چرا حبابِ زیر آب هنگام بالا آمدن بزرگ می‌شود؟","فشار و حجم گاز","یک حباب را در عمق‌های متوالی دنبال کن و فرض دمای تقریباً ثابت را بنویس."],
+      ["چرا روغن و آب لایه‌لایه می‌شوند؟","چگالی و امتزاج‌پذیری","دو عاملِ جداگانهٔ حل نشدن و ترتیب عمودی لایه‌ها را نشان بده."],
+      ["چرا گردابه در خروجی وان ایجاد می‌شود؟","تکانهٔ زاویه‌ای و شرایط اولیه","چرخش اولیه و هندسهٔ خروجی را تغییر بده؛ جهت را قانون همیشگی معرفی نکن."],
+      ["چرا صدای ترکیدن حباب از خودِ حباب بزرگ‌تر به نظر می‌رسد؟","نوسان حباب و موج فشار","تغییر حجم سریع و موجِ ایجادشده در محیط را آهسته کن."],
+      ["چرا هوای داخل پمپ دوچرخه گرم می‌شود؟","کارِ فشرده‌سازی گاز","پیستون و ذرات هوا را شفاف کن و ورود انرژی از حرکت دست را نشان بده."],
+      ["چرا شیر مکنده به سطح صاف بهتر می‌چسبد؟","اختلاف فشار و آب‌بندی","مقطع تماس مکنده را روی شیشه و سطح زبر مقایسه کن."],
+      ["چرا قایق تندرو روی آب بالاتر می‌آید؟","نیروی هیدرودینامیکی و پلنینگ","بدنه را در دو سرعت نشان بده و سطح تماس آب را رنگی کن."],
+      ["چرا بطری پلاستیکی با سرد شدن هوای داخل مچاله می‌شود؟","دما، فشار گاز و فشار بیرون","بطری را شفاف کن و فشار دو طرف دیواره را هنگام سرد شدن مقایسه کن."]
+    ]},
+    {"id":"electricity","title":"برق و مغناطیس","icon":"electric","accent":"#a6832d","tint":"#fbf3cf","description":"از آهنربای یخچال تا شارژر بی‌سیم؛ نیروهایی که دیده نمی‌شوند.","tags":["مدار","میدان","القای الکتریکی"],"styles":["inside","deep"],"start":false,"ideas":[
+      ["چرا بادکنکِ مالش‌داده‌شده به دیوار می‌چسبد؟","الکتریسیتهٔ ساکن و قطبش","بار سطح بادکنک و جابه‌جایی نسبی بارها در دیوار را شماتیک نشان بده."],
+      ["چرا گاهی با دست زدن به دستگیره جرقه می‌زنیم؟","اختلاف پتانسیل و تخلیهٔ ساکن","تجمع بار روی بدن مدل و مسیر تخلیه را در نمای نزدیک نمایش بده."],
+      ["چرا پرنده روی یک سیم برق معمولاً دچار برق‌گرفتگی نمی‌شود؟","اختلاف پتانسیل میان نقاط تماس","فقط مدل شماتیکِ یک سیم و دو نقطهٔ تماس را نشان بده؛ تماس‌های متفاوت را جدا کن."],
+      ["آهنربا چرا همهٔ فلزها را جذب نمی‌کند؟","ویژگی مغناطیسی مواد","چند مادهٔ نام‌گذاری‌شده را مقابل یک آهنربا در مقیاس یکسان قرار بده."],
+      ["چرا قطب‌نما جهت خاصی را نشان می‌دهد؟","میدان مغناطیسی زمین و گشتاور","بردار میدان و چرخش سوزن را روی کرهٔ زمین نشان بده."],
+      ["اگر آهنربا را نصف کنیم، قطب‌ها چه می‌شوند؟","دوقطبی مغناطیسی","آهنربای شماتیک را تقسیم کن و جهت‌های میدان هر قطعه را دوباره رسم کن."],
+      ["موتور کوچک اسباب‌بازی چطور می‌چرخد؟","نیروی مغناطیسی بر جریان","آرمیچر و آهنرباها را برش بزن و تغییر جهت جریان را هم‌زمان نمایش بده."],
+      ["دینام دوچرخه چطور حرکت را به نور تبدیل می‌کند؟","القای الکترومغناطیسی","چرخش آهنربا، سیم‌پیچ و روشن شدن لامپ را در سه مرحله مرتبط کن."],
+      ["شارژر بی‌سیم چطور بدون تماس انرژی می‌فرستد؟","القای متقابل","دو سیم‌پیچ را در مقطع گوشی و پایهٔ شارژ روبه‌روی هم نشان بده."],
+      ["چرا آهنربا در لولهٔ مسی آهسته‌تر می‌افتد؟","جریان گردابی و قانون لنز","لوله را شفاف کن و حلقه‌های جریان و نیروی مخالف را رنگی کن."],
+      ["چرا سیم نازک با جریان زیاد بیشتر گرم می‌شود؟","مقاومت و گرمایش ژولی","دو رسانا با جنس و طول برابر و ضخامت متفاوت را در مدل کم‌خطر مقایسه کن."],
+      ["فیوز چطور از مدار محافظت می‌کند؟","گرمایش و قطع مدار","در یک مدار شماتیک، افزایش جریان و قطع رشتهٔ فیوز را آهسته نمایش بده."],
+      ["چرا لامپ LED با رشته‌ای فرق دارد؟","تبدیل انرژی و نیمه‌رسانا","دو مسیر تبدیل انرژی به نور و گرما را به صورت کیفی کنار هم نمایش بده."],
+      ["خازن چطور بار را نگه می‌دارد؟","جدایش بار و انرژی میدان","دو صفحه و دی‌الکتریک را نشان بده و روند شارژ و تخلیه را بدون مدار خطرناک بساز."],
+      ["چرا جریان متناوب جهتش را عوض می‌کند؟","سیگنال متناوب و بسامد","نمودار زمانی و حرکت شماتیک بارها را هم‌زمان نمایش بده."],
+      ["آیا الکترون‌ها با سرعت نور در سیم می‌دوند؟","سرعت رانش و انتشار اثر الکتریکی","حرکت آهستهٔ حامل‌ها و رسیدن اثر مدار را به‌عنوان دو مقیاس جدا نشان بده."],
+      ["چرا کابل شارژ بلند ممکن است افت ولتاژ بیشتری داشته باشد؟","مقاومت رسانا و طول","دو کابلِ هم‌جنس و هم‌ضخامت با طول‌های متفاوت را در مدار مدل مقایسه کن."],
+      ["بلندگو چگونه برق را به صدا تبدیل می‌کند؟","سیم‌پیچ، آهنربا و ارتعاش","مقطع بلندگو را با حرکت دیافراگم و تغییر جهت جریان نشان بده."],
+      ["میکروفن پویا چگونه حرکت را به سیگنال تبدیل می‌کند؟","القای ناشی از ارتعاش","حرکت دیافراگم و سیم‌پیچ را به شکل موج خروجی متصل کن."],
+      ["چرا قطار مغناطیسی می‌تواند بدون چرخ معلق بماند؟","شناوری مغناطیسی و کنترل پایداری","ریل و قطار را برش بزن و نقش تعلیق و حرکت را از هم جدا کن."],
+      ["اجاق القایی چطور ظرف را گرم می‌کند؟","میدان متغیر و جریان القایی","سیم‌پیچِ زیر صفحه و جریان‌های داخل کف ظرف مناسب را نمایش بده."],
+      ["چرا بدنهٔ فلزی مثل یک قفس فاراده عمل می‌کند؟","بازآرایی بار و میدان الکتریکی","بارها را روی پوستهٔ رسانا جابه‌جا کن و میدان داخل را در مدل مناسب نشان بده."],
+      ["چرا یک آهنربا می‌تواند آهن را موقتاً آهنربا کند؟","دامنه‌های مغناطیسی","از میخ به مدل دامنه‌های داخلی زوم کن و جهت‌گیری آن‌ها را مقایسه کن."],
+      ["چرا سلول خورشیدی زیر نور جریان می‌سازد؟","اثر فتوولتائیک","مقطع سادهٔ سلول را با ورود فوتون و جداسازی حامل‌های بار نمایش بده."]
+    ]},
+    {"id":"space","title":"جاذبه و فضا","icon":"space","accent":"#657da7","tint":"#e8eefb","description":"مدارها، بی‌وزنی و فاصله‌هایی که تصورشان یک تصویر خوب می‌خواهد.","tags":["مدار","گرانش","مقیاس"],"styles":["deep","inside"],"start":false,"ideas":[
+      ["چرا ماهواره مدام سقوط می‌کند اما به زمین نمی‌خورد؟","سقوط آزاد و سرعت مداری","مسیر پرتاب‌های افقی با سرعت‌های متفاوت را دور زمین روی هم نشان بده."],
+      ["چرا فضانوردان ایستگاه فضایی بی‌وزن‌اند؟","سقوط آزاد مشترک","زمین، ایستگاه و فضانورد را در یک نمای واحد با پیکان شتاب نمایش بده."],
+      ["چرا ماه روی زمین سقوط نمی‌کند؟","حرکت مداری و گرانش","مسیر مستقیمِ فرضی و مسیر خمیدهٔ واقعی ماه را با دو خط جدا کن."],
+      ["چرا وزن روی ماه فرق می‌کند اما جرم نه؟","جرم و شتاب گرانش","یک جسم را با ترازوی نیروسنج روی زمین و ماه نشان بده و برچسب جرم را ثابت نگه دار."],
+      ["چرا زمین تقریباً کروی است؟","گرانش، چرخش و تعادل شکل","تجمع ماده را در یک مدل ساده نشان بده و تفاوت کرهٔ کامل با زمین را مشخص کن."],
+      ["چرا همهٔ ماهواره‌ها در یک ارتفاع نمی‌چرخند؟","نوع مدار و کاربرد","سه مدار کم‌ارتفاع، میانی و زمین‌آهنگ را با کاربردهای عمومی مقایسه کن."],
+      ["چرا ماهوارهٔ زمین‌آهنگ ثابت به نظر می‌رسد؟","دورهٔ مداری و چرخش زمین","چرخش زمین و ماهوارهٔ استوایی را از دو چارچوب دید نمایش بده."],
+      ["چرا جزر و مد فقط سمت ماه نیست؟","اختلاف میدان گرانشی","نیروی نسبی در مرکز و دو سوی زمین را با پیکان‌های مقایسه‌ای نمایش بده."],
+      ["چرا همیشه تقریباً یک روی ماه را می‌بینیم؟","قفل کشندی و هم‌زمانی دوران و گردش","یک علامت روی ماه بگذار و یک دور کامل حرکتش را از بالا دنبال کن."],
+      ["چرا فصل‌ها به فاصلهٔ زمین از خورشید وابسته نیستند؟","کجی محور و زاویهٔ تابش","دو نیم‌کره را در دو نقطهٔ مدار با طول روز و زاویهٔ نور مقایسه کن."],
+      ["چرا در زمستان روزها کوتاه‌تر می‌شوند؟","کجی محور و مسیر روزانهٔ خورشید","دایرهٔ عرض جغرافیایی مشخص را روی کرهٔ زمین روشن کن."],
+      ["چرا غروبِ ماه با غروبِ خورشید هم‌زمان نیست؟","هندسهٔ مدار ماه و فازها","موقعیت زمین، ماه و خورشید را در چند فاز با خط افق ناظر نشان بده."],
+      ["چرا در ماه آسمانِ روز هم تاریک است؟","نبود جو قابل‌توجه و پراکندگی","دو ناظر روی زمین و ماه را با تابش خورشید و مسیر نور پراکنده مقایسه کن."],
+      ["چرا آسمان شب همه‌جا مثل سطح یک ستاره روشن نیست؟","پارادوکس اولبرس و جهانِ تحول‌یابنده","فرضِ جهانِ ایستا و بی‌نهایت‌قدیمی را از مدل واقعی جدا و با خط زمان نشان بده."],
+      ["چرا موشک برای رفتن به مدار کج می‌شود؟","سرعت افقی و ورود به مدار","ارتفاع و مؤلفهٔ افقی سرعت را روی مسیر صعود علامت بزن."],
+      ["چرا بازگشت از فضا این‌قدر داغ است؟","فشرده‌سازی هوا و اتلاف انرژی","جریان جلوی سپر حرارتی را نشان بده و صرفاً به اصطکاک سطحی بسنده نکن."],
+      ["چرا شهاب‌ها پیش از رسیدن به زمین روشن می‌شوند؟","گرمایش و برهم‌کنش با جو","ورود ذره و هوای پیرامونش را با مسیر نورانی شماتیک نشان بده."],
+      ["چرا سرعت فرار با وزنِ خودِ جسم یکی نیست؟","انرژی گرانشی و سرعت اولیه","دو جسم با جرم‌های مختلف را روی یک سیارهٔ یکسان در مدلِ بدون هوا مقایسه کن."],
+      ["چرا مدار سیاره‌ها دایرهٔ کامل نیست؟","مدار بیضوی و دو کانون","یک مدار بیضوی را با خورشید در کانون رسم کن و فاصله‌های متفاوت را نشان بده."],
+      ["چرا سیاره نزدیک خورشید معمولاً سریع‌تر می‌گردد؟","سرعت و دورهٔ مداری","دو مدار با مقیاس و دورهٔ روشن را هم‌زمان نمایش بده."],
+      ["چرا یک روزِ سیاره با یک سالش یکی نیست؟","دوران و گردش","دو شمارندهٔ چرخش محوری و گردش به دور ستاره را مستقل نشان بده."],
+      ["چرا زمان در GPS نیاز به اصلاح دارد؟","اثرهای نسبیت بر زمان‌سنجی","دو ساعت شماتیک روی زمین و مدار را نشان بده؛ اثر سرعت و گرانش را جدا کن."],
+      ["چرا سیاه‌چاله یک جاروبرقی کیهانی نیست؟","جرم، فاصله و میدان گرانشی","جرم یک ستاره را ثابت نگه دار و فقط شعاعش را کم کن؛ مدار جسم دوردست را مقایسه کن."],
+      ["فاصلهٔ زمین و ماه در مقیاس یک توپ چقدر می‌شود؟","مقیاس واقعی و نسبت فاصله به اندازه","زمینِ توپی را در یک فضای آشنا بگذار و محلِ ماه را با نسبت‌های بررسی‌شده تعیین کن."]
+    ]},
+    {"id":"home","title":"فیزیک توی خانه","icon":"home","accent":"#408b72","tint":"#e1f3e9","description":"چیزهای آشنایی که هر روز کنارشان زندگی می‌کنیم و کمتر می‌پرسیم چرا.","tags":["آشپزخانه","اشیای آشنا","تجربهٔ روزمره"],"styles":["inside","deep"],"start":true,"ideas":[
+      ["چرا قطرهٔ آخر از لبهٔ قوری راه می‌افتد؟","ترشوندگی و اثر قوری","لبهٔ خروجی را در مقطع نشان بده و نقش شکل لبه و سرعت ریختن را مقایسه کن."],
+      ["چرا کیسهٔ چیپس در ارتفاع پف می‌کند؟","اختلاف فشار داخل و بیرون","یک بسته را با فشار داخلی اولیهٔ ثابت در دو ارتفاع نشان بده."],
+      ["چرا کیسهٔ جاروبرقی باید هوا را عبور بدهد؟","جریان هوا و فیلتر","مسیر هوا و ذرات را از دهانه تا فیلتر در بدنهٔ شفاف جارو دنبال کن."],
+      ["چرا درِ یخچال گاهی بلافاصله سخت‌تر باز می‌شود؟","دما، فشار و آب‌بندی","هوای گرمِ واردشده و سرد شدن آن پس از بسته شدن در را نمایش بده."],
+      ["چرا لباس‌ها در خشک‌کن به دیواره می‌چسبند؟","حرکت دایره‌ای و خروج آب","یک سوراخِ دیگ و قطرهٔ آب را از نمای نزدیک دنبال کن."],
+      ["چرا ماشین لباس‌شوییِ نامتعادل می‌لرزد؟","جرم خارج از محور و نیروی دوره‌ای","توزیع نامتقارن لباس و حرکت مرکز جرمِ دیگ را شفاف نشان بده."],
+      ["چرا فویلِ مچاله با فویل صاف یک‌جور دیده نمی‌شود؟","بازتاب منظم و پخشیده","زاویهٔ ریزسطح‌ها و پرتوهای بازتابی را در دو حالت نشان بده."],
+      ["چرا یک دستمال مرطوب گردوغبار را بهتر جمع می‌کند؟","چسبندگی، ترشوندگی و نیروهای سطحی","تماس الیاف خشک و مرطوب با ذرات را بزرگ‌نمایی کن."],
+      ["چرا کفگیرِ سوراخ‌دار مایع را نگه نمی‌دارد؟","جریان گرانشی و اندازهٔ روزنه","مایع و تکه‌های جامد را هنگام بالا آمدن کفگیر از مقطع نشان بده."],
+      ["چرا پرتاب سس کچاپ از بطری سخت و بعد ناگهانی است؟","سیال غیرنیوتنی و آستانهٔ جریان","حرکت سس را در دو شرایط تنش با پیکان‌های ساده نمایش بده."],
+      ["چرا عسل و آب از قاشق یکسان نمی‌ریزند؟","گرانروی و جریان","دو قاشق یکسان را با مایع‌های هم‌دما از یک زاویه کج کن."],
+      ["چرا کاغذِ تاخورده وزن بیشتری تحمل می‌کند؟","هندسهٔ مقطع و سختی خمشی","یک برگ تخت و همان برگ آکاردئونی را زیر بار یکسان مقایسه کن."],
+      ["چرا پایهٔ صندلی باید از بدنه فاصله داشته باشد؟","سطح اتکا و پایداری","مرکز جرمِ صندلی مدل و مرز واژگونی را با تغییر عرض پایه‌ها نشان بده."],
+      ["چرا توپ داخل یک کاسه به پایین‌ترین نقطه می‌رود؟","انرژی پتانسیل و تعادل پایدار","چند موقعیت توپ را با ارتفاع و انرژی نسبی برچسب بزن."],
+      ["چرا باد درِ نیمه‌باز را به هم می‌کوبد؟","اختلاف فشار و گشتاور","مسیر هوا و نیروی وارد بر دو سوی در را در نمای بالا نشان بده."],
+      ["چرا دستهٔ چاقوی آشپزخانه با تیغه یک جنس نیست؟","رسانش و طراحی کاربردی","مقطع تیغه و دسته را با مسیر انتقال گرما و نقش گرفتن وسیله مقایسه کن."],
+      ["چرا کف قابلمه همیشه دقیقاً هم‌اندازهٔ شعله انتخاب نمی‌شود؟","پخش گرما و هندسهٔ انتقال","دو اندازهٔ منبع گرما را زیر کف چندلایهٔ مدل نمایش بده."],
+      ["چرا مایکروویو غذا را گاهی نامساوی گرم می‌کند؟","میدان الکترومغناطیسی و جذب","نواحی مختلف میدان و حرکت سینی را در مقطع دستگاه نشان بده."],
+      ["چرا بشقابِ چرخان به گرم شدن کمک می‌کند؟","میانگین‌گیری از میدان ناهمگن","مسیر چند نقطهٔ غذا را در نواحی گرم و سرد مدل دنبال کن."],
+      ["چرا لبهٔ لیوان روی میز حلقهٔ آب می‌گذارد؟","میعان و حرکت قطره‌ها","شکل‌گیری قطره روی سطح سرد و جمع شدن در محل تماس را نمایش بده."],
+      ["چرا سلفون به بعضی ظرف‌ها بهتر می‌چسبد؟","تماس سطحی و چسبندگی","سطح صاف و زبر را در مقطع بزرگ کن و مساحت تماس واقعی را نشان بده."],
+      ["چرا قیچی با تیغهٔ کوتاه نزدیک محور قوی‌تر می‌بُرد؟","اهرم و گشتاور","دو محل قرار گرفتن کاغذ نسبت به پیچِ قیچی را با نیروی دستِ برابر مقایسه کن."],
+      ["چرا چمدان چرخ‌دار روی فرش سخت‌تر حرکت می‌کند؟","مقاومت غلتشی و تغییر شکل سطح","چرخ را روی کف سخت و فرش از مقطع دنبال کن."],
+      ["چرا آب در سینک با صدای متفاوت به ظرف خالی و پُر می‌ریزد؟","تشدید، حباب‌ها و هندسهٔ ظرف","پر شدن آرام یک ظرف را با تغییر حجم هوا و صدا در کنار تصویر نشان بده."]
+    ]},
+    {"id":"transport","title":"حرکت در شهر","icon":"transport","accent":"#5283a2","tint":"#e5f0f5","description":"فیزیکی که در خودرو، مترو، دوچرخه و مسیرهای هرروزه همراه ماست.","tags":["ترمز","چرخش","ایمنی و طراحی"],"styles":["deep","inside"],"start":false,"ideas":[
+      ["چرا دو برابر شدن سرعت، فاصلهٔ ترمز را خیلی بیشتر می‌کند؟","انرژی جنبشی و کار اصطکاک","دو توقف مدل با سرعت اولیهٔ متفاوت و فرض‌های یکسان را از بالا مقایسه کن."],
+      ["چرا کمربند ایمنی فقط یک بند ساده نیست؟","مهار اینرسی و افزایش زمان توقف","مدل بدن، کمربند و کشش کنترل‌شده را بدون صحنهٔ آسیب نمایش بده."],
+      ["ایربگ چطور شدتِ توقف را پخش می‌کند؟","زمان توقف و توزیع فشار","یک آدمک مدل را با کیسهٔ هوا و بدون آن در شبیه‌سازی کیفی مقایسه کن."],
+      ["چرا لاستیک خودرو شیار دارد؟","تخلیهٔ آب و تماس تایر","مقطع تایر روی آب را با مسیر خروج آب از شیارها نشان بده."],
+      ["چرا روی آب، فرمان گاهی بی‌اثر می‌شود؟","آب‌سواری تایر و افت تماس","یک تایر را در مدلِ لایهٔ آب و با افزایش سرعت نمایش بده."],
+      ["ABS چطور جلوی قفل شدن چرخ را می‌گیرد؟","لغزش، اصطکاک و کنترل ترمز","چرخ قفل‌شده و چرخِ با کنترل ترمز را با پیکان جهت حرکت مقایسه کن."],
+      ["چرا موتورسوار در پیچ کج می‌شود؟","تعادل گشتاور در گردش","نیروی تماس و وزن موتورسوار را روی یک نمای روبه‌رو رسم کن."],
+      ["چرا مسیرِ بعضی پیچ‌های جاده شیب عرضی دارد؟","پیچ شیب‌دار و نیروی عمودی","یک مقطع جاده را با پیکان نیروها و خودرو مدل نشان بده."],
+      ["چرا دیفرانسیل برای پیچیدن لازم است؟","شعاع گردش و سرعت چرخ‌ها","دو مسیر داخلی و خارجی چرخ‌ها را در یک پیچ از بالا نشان بده."],
+      ["چرا چرخ قطار کاملاً استوانه‌ای نیست؟","هندسهٔ چرخ و هدایت روی ریل","مقطع چرخ‌های مخروطی‌شکل و تغییر شعاع تماس را روی ریل نمایش بده."],
+      ["چرا بین ریل‌ها یا در اتصالشان انبساط مهم است؟","تغییر طول و تنش گرمایی","ریل مدل را با تغییر دما و انواع اتصال شماتیک نشان بده."],
+      ["چرا صدای مترو در تونل زودتر به گوش می‌رسد؟","انتشار و بازتاب صوت در تونل","منبع دوردست و مسیر موج را تا سکوی خالی دنبال کن."],
+      ["چرا ترمزهای خودرو در سرازیری داغ می‌شوند؟","تبدیل انرژی پتانسیل به گرما","افت ارتفاع خودرو را کنار انرژیِ منتقل‌شده به ترمز نمایش بده."],
+      ["چرا ترمز احیاکننده می‌تواند باتری را شارژ کند؟","تبدیل موتور به مولد","مسیر انرژی را هنگام حرکت و هنگام کاهش سرعت معکوس کن."],
+      ["چرا باد مخالف روی دوچرخه خیلی اثر می‌گذارد؟","سرعت نسبی هوا و پسا","دوچرخه‌سوار را با باد موافق و مخالف و سرعت زمینی برابر نمایش بده."],
+      ["چرا پشت کامیون شکلِ جریان هوا پیچیده می‌شود؟","دنبالهٔ آشفته و پسا","صرفاً مدل تونل بادِ وسیله را از بالا نشان بده؛ رفتار رانندگی پیشنهاد نکن."],
+      ["چرا خودروهای مسابقه‌ای بال دارند؟","نیروی رو به پایین و چسبندگی","جهت نیرو و جریان اطراف بالِ خودرو را با بال هواپیما مقایسه کن."],
+      ["چرا یک دست‌انداز، خودرو را چند بار بالا و پایین می‌برد؟","فنر، جرم و میرایی","تعلیق شفاف را با کمک‌فنر سالم و مدلِ بدون میرایی مقایسه کن."],
+      ["چرا دندهٔ سبک رکاب زدن در سربالایی را آسان می‌کند؟","نسبت دنده و گشتاور","چرخ‌دنده‌های جلو و عقب را با تعداد دندانهٔ مشخص نمایش بده."],
+      ["چرا زنجیر دوچرخه با دنده عوض کردن مسیرش را تغییر می‌دهد؟","انتقال نیرو و نسبت دوران","خط حرکت زنجیر را بین دو جفت چرخ‌دنده دنبال کن."],
+      ["چرا آینهٔ بغل بعضی خودروها فاصله را متفاوت نشان می‌دهد؟","آینهٔ محدب و اندازهٔ تصویر","یک جسم ثابت را در آینهٔ تخت و محدب با میدان دید متفاوت مقایسه کن."],
+      ["چرا نور چراغ در مه می‌تواند دید را بدتر کند؟","پس‌پراکندگی و زاویهٔ تابش","مسیر نورِ بازگشته از مه را تا چشم راننده در مدلِ ثابت نمایش بده."],
+      ["چرا قطارِ بلند با یک ترمز فوراً نمی‌ایستد؟","تکانه، اصطکاک و توزیع ترمز","قطار مدل را با جرم و سرعت روشن نشان بده و زمان توقف را به فاصله وصل کن."],
+      ["چرا بارِ روی سقف خودرو پایداری را تغییر می‌دهد؟","ارتفاع مرکز جرم و گشتاور واژگونی","یک خودروی مدل را با بار یکسان در دو ارتفاع و روی سکوی متحرک مقایسه کن."]
+    ]},
+    {"id":"sport","title":"بدن، بازی و ورزش","icon":"sport","accent":"#bc7a41","tint":"#fff0e1","description":"فیزیک حرکت‌های ورزشی، توپ‌ها و مهارت‌هایی که شبیه جادو هستند.","tags":["پرتاب","چرخش","انرژی"],"styles":["deep","inside"],"start":false,"ideas":[
+      ["چرا دونده پیش از دویدن به زمین نیرو وارد می‌کند؟","کنش و واکنش و اصطکاک","تماس کفش و زمین و جهت نیروهای وارد بر هر جسم را جدا نشان بده."],
+      ["چرا دویدن روی شن سخت‌تر از آسفالت است؟","تغییر شکل سطح و اتلاف انرژی","فرورفتن پا و مسیر انرژی را روی دو سطح مدل مقایسه کن."],
+      ["چرا بازیکن بسکتبال پیش از پرش زانو را خم می‌کند؟","کار نیرو و زمان شتاب‌گیری","حرکت مرکز جرم در دو پرش مدل را با فاصلهٔ شتاب‌گیری مقایسه کن."],
+      ["چرا توپ بسکتبال با فشار باد متفاوت جور دیگری می‌جهد؟","تغییر شکل و ذخیرهٔ انرژی","برخورد دو توپ یکسان با فشار داخلی مشخص را آهسته نشان بده."],
+      ["چرا توپ تنیس پُرز دارد؟","پسا و رفتار جریان پیرامون توپ","سطح توپ و لایهٔ هوا را با مدل کیفیِ سرعت و چرخش نمایش بده."],
+      ["چرا توپ گلف فرورفتگی دارد؟","لایهٔ مرزی و مقاومت هوا","جریان اطراف توپ صاف و فرورفته را با شرایط مقایسهٔ روشن نشان بده."],
+      ["چرا توپ پینگ‌پنگ این‌قدر به چرخش حساس است؟","اثر مگنوس و نسبت نیرو به جرم","دو ضربهٔ مدل با چرخش متفاوت را در نمای جانبی مقایسه کن."],
+      ["چرا حرکت دست‌ها روی پرش طول اثر دارد؟","تکانهٔ زاویه‌ای و کنترل وضعیت","چرخش بدن در هوا را با دو الگوی دست، بدون ادعای تغییر مسیر مرکز جرم، نشان بده."],
+      ["چرا ژیمناست با جمع کردن بدن سریع‌تر می‌چرخد؟","لختی دورانی","شکل بدن و شعاع توزیع جرم را روی یک چرخش هوایی مدل نمایش بده."],
+      ["چرا شیرجه‌رو پیش از ورود به آب بدنش را صاف می‌کند؟","کنترل دوران و شکل ورود","تغییر حالتِ جمع به باز را با سرعت زاویه‌ای نسبی نشان بده."],
+      ["چرا کفش فوتبال میخ دارد؟","درگیری با سطح و انتقال نیرو","تماس کف صاف و استوک را روی خاکِ مدل از مقطع نمایش بده."],
+      ["چرا کفِ سالن ورزشی نه خیلی لیز است و نه خیلی چسبنده؟","اصطکاک و نیاز حرکتی","یک توقف و یک چرخش مدل را روی سه سطح با اصطکاک متفاوت مقایسه کن."],
+      ["چرا دوچرخه‌سوارِ مسابقه بدنش را جمع می‌کند؟","مساحت روبه‌جریان و پسا","مسیر هوا دور دو وضعیت بدن را در تونل باد مدل نشان بده."],
+      ["چرا کلاه دوچرخه برای ضربه تغییر شکل می‌دهد؟","جذب انرژی و مسافت توقف","مقطع لایهٔ فومی را زیر ضربهٔ شبیه‌سازی‌شده فشرده کن."],
+      ["چرا طنابِ کوهنوردی کش می‌آید؟","انرژی کشسانی و زمان توقف","فقط مدل جرم و طناب را با دو میزان کشسانی نشان بده؛ اجرای واقعی پیشنهاد نکن."],
+      ["چرا تیرک پرش با نیزه خم می‌شود؟","ذخیره و بازگشت انرژی کشسانی","مسیر انرژیِ دویدن، خم شدن تیرک و بالا رفتن مرکز جرم را مرتبط کن."],
+      ["چرا پرتاب‌کنندهٔ چکش قبل از رها کردن می‌چرخد؟","سرعت مماسی و نیروی مرکزگرا","مسیر دایره‌ای و جهت سرعت در لحظهٔ رها شدن را نشان بده."],
+      ["آیا بهترین زاویهٔ پرتاب همیشه ۴۵ درجه است؟","حرکت پرتابی و فرض‌های مدل","مدل بدون هوا و مدل با ارتفاع شروع متفاوت را از هم جدا کن."],
+      ["چرا توپ با چرخش عقب روی میز رفتار عجیبی دارد؟","اصطکاک هنگام برخورد","جهت سرعتِ نقطهٔ تماس را پیش و پس از برخورد آهسته کن."],
+      ["چرا دستکش بوکس می‌تواند زمان ضربه را تغییر دهد؟","تغییر شکل و ضربه","دو بالشتک با مشخصات متفاوت را در مدل نیرو و زمان، بدون نمایش درگیری، مقایسه کن."],
+      ["چرا شناگر با دستش آب را به عقب می‌راند؟","تکانهٔ سیال و نیروی پیشران","مسیر آب پشت دست و نیروی وارد بر شناگر را از بالا نمایش بده."],
+      ["چرا شکل بدن در شیرجه روی پاشش آب اثر دارد؟","مساحت ورود و جابه‌جایی سیال","دو جسم بی‌جان با شکل‌های متفاوت را در شبیه‌سازی آب مقایسه کن."],
+      ["چرا اسکیت روی یخ با راه رفتن فرق دارد؟","تماس، اصطکاک و خواص سطح یخ","لبهٔ تیغه و سطح تماس را نزدیک نشان بده و توضیح تک‌علتی را به چالش بکش."],
+      ["چرا موج‌سوار روی تخته می‌ماند و حرکت می‌کند؟","شناوری و نیروهای جریان","تخته را در مقطع موج با جهت جریان و نیروهای اصلی دنبال کن."]
+    ]},
+    {"id":"machines","title":"داخلِ سازوکارها","icon":"machine","accent":"#608a70","tint":"#e6f0e5","description":"برش بزن، داخلش را ببین و بفهم چرا دقیقاً این‌طور کار می‌کند.","tags":["مهندسی روزمره","اهرم","تبدیل انرژی"],"styles":["inside","deep"],"start":false,"ideas":[
+      ["ترمز اضطراری آسانسور چطور کابین را نگه می‌دارد؟","مکانیزم گوه و کنترل سرعت","یک سامانهٔ نمونه را با گاورنر، ریل و گیره به‌صورت شماتیک باز کن."],
+      ["چرا آسانسور وزنهٔ تعادل دارد؟","توازن نیرو و کاهش کار موتور","کابین، وزنه و موتور را در مقطع چاه با بارهای مختلف نشان بده."],
+      ["چرا پنجرهٔ هواپیما گوشه‌های گرد دارد؟","تمرکز تنش","دو شکل پنجره را زیر تنشِ مدل قرار بده و توزیع تنش را رنگی کن."],
+      ["بالِ هواپیما چرا هنگام پرواز کمی خم می‌شود؟","انعطاف سازه و توزیع بار","بال مدل را با تکیه‌گاه و بار گسترده به‌صورت اغراق‌شده خم کن."],
+      ["چرا بدنهٔ زیردریایی با قایق معمولی فرق دارد؟","فشار بیرونی و کمانش","دو پوسته با هندسهٔ مشخص را در مدل افزایش فشار مقایسه کن."],
+      ["چرا پل‌ها گاهی با مثلث ساخته می‌شوند؟","پایداری هندسی خرپا","یک چارچوب چهارضلعی و مثلثی را زیر نیروی جانبی مقایسه کن."],
+      ["چرا آچار بلندتر پیچ را راحت‌تر باز می‌کند؟","مزیت مکانیکی و بازوی نیرو","نیروی دست برابر را در دو فاصله از محور پیچ اعمال کن."],
+      ["چرا قرقره می‌تواند بلند کردن بار را آسان کند؟","تقسیم کشش و مسافت حرکت","قرقرهٔ ثابت و متحرک را با تعداد رشته‌های نگه‌دارندهٔ بار مقایسه کن."],
+      ["جک هیدرولیکی چطور با پیستون کوچک بار بزرگ را بالا می‌برد؟","اصل پاسکال و سطح پیستون","مقطع دو سیلندر را با فشار و جابه‌جاییِ نسبی نمایش بده."],
+      ["چرا چرخ‌دندهٔ کوچک، چرخ‌دندهٔ بزرگ را آرام‌تر می‌چرخاند؟","نسبت دندانه‌ها و سرعت زاویه‌ای","چند دندانه را رنگی کن و یک دور کاملِ ورودی را دنبال کن."],
+      ["چرا پیچ چیزی شبیه سطح شیب‌دارِ پیچیده است؟","اهرمِ پیچ و گام رزوه","رزوه را باز کن و آن را به یک سطح شیب‌دار تبدیل کن."],
+      ["چرا سطح شیب‌دار کار را آسان‌تر اما مسیر را طولانی‌تر می‌کند؟","کار و مزیت مکانیکی","یک بار را در دو مسیر قائم و رمپ با شرایط اصطکاک مشخص بالا ببر."],
+      ["کمک‌فنر چگونه تکان را به گرما تبدیل می‌کند؟","میرایی و جریان سیال","پیستون، مجراهای ریز و حرکت روغن داخل کمک‌فنر را برش بزن."],
+      ["چرا ساختمان بلند می‌تواند وزنهٔ آویزان داشته باشد؟","میرایی تنظیم‌شده و نوسان","ساختمان و جرمِ میراگر را در دو حرکتِ دارای اختلاف فاز نشان بده."],
+      ["چرا فنر به شکل مارپیچ ساخته می‌شود؟","تغییر شکل کشسان و هندسه","یک میله و یک فنر از مادهٔ مشابه را در مدل تحت بار مقایسه کن."],
+      ["قفل کمربند خودرو چطور حرکت ناگهانی را تشخیص می‌دهد؟","اینرسی و قفل مکانیکی","یک نوع مکانیزم نمونه را با حرکت آرام و شتاب ناگهانی نمایش بده."],
+      ["چرا پنکه در یک جهت هوا را بیشتر می‌راند؟","زاویهٔ پره و تکانهٔ هوا","پره را در مقطع نشان بده و جهت جریان را نسبت به زاویهٔ آن دنبال کن."],
+      ["پمپ آب چطور به مایع انرژی می‌دهد؟","پروانه و افزایش هد","ورود مایع، عبور از پروانه و خروج را با یک مسیر رنگی نمایش بده."],
+      ["چرا توربین بادی فقط یک پنکهٔ بزرگ نیست؟","تبدیل انرژی و گشتاور آیرودینامیکی","نیروهای وارد بر پره و انتقال چرخش به مولد را مرحله‌ای نشان بده."],
+      ["چرا بالون هوای گرم به مشعل نیاز دارد؟","چگالی و شناوری","داخل بالون را شفاف کن و وزن کل و نیروی شناوری را در دو دما مقایسه کن."],
+      ["چرا دوچرخه در حال حرکت راحت‌تر متعادل می‌شود؟","هندسهٔ فرمان و پایداری دینامیکی","اثر چند عامل را در مدلِ چرخ و فرمان نشان بده؛ یک علت یگانه اعلام نکن."],
+      ["چرا کفِ جعبه‌های مقوایی موج‌دار است؟","سختی خمشی با جرم کم","لایه‌های مقوا را باز کن و ساختار موجی را زیر بار نشان بده."],
+      ["ترموستاتِ دوفلزی چگونه دما را به حرکت تبدیل می‌کند؟","انبساط متفاوت دو فلز","یک نوار دولایه را با گرم و سرد شدن در مقطع خم کن."],
+      ["چرا چتر معمولی در بادِ شدید پشت‌ورو می‌شود؟","اختلاف فشار و پایداری سازه","جریان و فشار روی گنبد چتر مدل و تغییر شکل میله‌ها را نمایش بده."]
+    ]},
+    {"id":"whatif","title":"اگر قانون‌ها عوض شوند…","icon":"whatif","accent":"#aa6986","tint":"#fae8ef","description":"آزمایش‌های ذهنی با فرض‌های روشن؛ یک تغییر کوچک و جهانی متفاوت.","tags":["سناریوی فرضی","آزمایش ذهنی","پیش‌بینی"],"styles":["deep","inside"],"start":false,"ideas":[
+      ["اگر زمین ناگهان از چرخش بایستد، اجسام چه می‌کنند؟","اینرسی؛ سناریوی غیرواقعی با فرضِ توقف سطح","ابتدا فرضِ توقف سطح و ادامهٔ حرکت اجسام را بنویس، سپس مسیرها را روی کره نشان بده."],
+      ["اگر جاذبهٔ زمین نصف شود، پرش ما چطور تغییر می‌کند؟","حرکت پرتابی با سرعت اولیهٔ ثابت","یک شخصیت مدل را با شرایط اولیهٔ برابر در دو میدان گرانش مقایسه کن."],
+      ["اگر روی ماه توپ را شوت کنیم، چه مسیری می‌رود؟","گرانش کمتر و نبود مقاومت هوای چشمگیر","پرتاب یکسان را روی زمین و ماه با مرزهای مدل نشان بده."],
+      ["اگر هوا مقاومت نداشت، قطرهٔ باران چطور سقوط می‌کرد؟","شتاب گرانشی و حذف پسا","فقط مدلِ سقوط از ارتفاع مشخص را با حالت دارای هوا مقایسه کن."],
+      ["اگر اصطکاکِ کف اتاق صفر شود، می‌توانیم راه برویم؟","نیروی تماس و پیشرانش","شخصیت را در یک اتاقِ فرضیِ بی‌اصطکاک با سطح اتکای مشخص نشان بده."],
+      ["اگر ماه دو برابر نزدیک‌تر بود، جزر و مد چه تغییری می‌کرد؟","وابستگی نیروی کشندی به فاصله","فاصلهٔ ماه را در مدل تغییر بده و توضیح بده که مدار و پیامدهای دیگر ثابت فرض شده‌اند."],
+      ["اگر خورشید فقط یک لحظه نور ندهد، چه زمانی متوجه می‌شویم؟","زمان انتشار نور","یک خاموشیِ فرضیِ تابش را روی خط مسیر نور تا زمین دنبال کن."],
+      ["اگر داخل آسانسورِ در حال سقوط آزاد ترازو بگذاریم، چه می‌بینیم؟","وزن ظاهری در سقوط آزاد","آدمک، ترازو و کابین را با شتاب مشترک و بدون نمایش سانحه نشان بده."],
+      ["اگر از قطارِ با سرعت ثابت توپ را بالا بیندازیم، کجا می‌افتد؟","سرعت نسبی و چارچوب مرجع","یک پرتاب را هم‌زمان از داخل واگنِ بسته و کنار ریل نمایش بده."],
+      ["اگر همان قطار هنگام پرتاب شتاب بگیرد، چه فرقی می‌کند؟","چارچوب شتاب‌دار","همان صحنه را با شتاب مشخص تکرار کن و اختلاف مسیر را برجسته کن."],
+      ["اگر از میان زمین یک تونلِ ایدئال بزنیم، سقوط چه می‌شود؟","گرانش درون کره و نوسان","زمینِ ایدئالِ بدون چرخش، هوا و گرما را از ابتدا برچسب بزن."],
+      ["اگر همهٔ آب‌های اقیانوس ناگهان یخ بزنند، حجم چه می‌شود؟","چگالیِ یخ و آب؛ مدل ساده‌شده","یک حجم مشخص را در فشار و دمای تعریف‌شده مقایسه کن؛ سناریو را پیش‌بینی اقلیمی ننام."],
+      ["اگر سرعت نور در یک بازی خیلی کمتر باشد، چه می‌بینیم؟","تأخیر دیداری در یک مدل فرضی","یک بازی ساده با بازتاب‌های دیررس بساز و مدل را از تغییر قوانین واقعی جدا کن."],
+      ["اگر روی زمین دو برابر سنگین‌تر به نظر برسیم، جرممان عوض شده؟","تفاوت جرم و وزن با تغییر گرانش","دو دنیای فرضی با گرانش متفاوت و یک جسمِ هم‌جرم نشان بده."],
+      ["اگر توپ را روی یک سیارکِ کوچک پرتاب کنیم، برمی‌گردد؟","سرعت فرار و اندازهٔ جرم آسمانی","سه سرعت اولیه را با جرم و شعاعِ فرضیِ مشخصِ سیارک مقایسه کن."],
+      ["اگر صدای رعد به سرعت نور می‌رسید، تجربه‌مان چه فرقی داشت؟","زمان سفر سیگنال؛ مدل مقایسه‌ای","فاصلهٔ یکسان را با دو سرعت فرضیِ سیگنال نمایش بده، بدون تغییر ماهیت فیزیکی صدا."],
+      ["اگر یک فنر ایدئال انرژی از دست ندهد، تا کی نوسان می‌کند؟","نوسان بدون میرایی","دو فنر مدل را با میراییِ صفر و غیرصفر در یک قاب نمایش بده."],
+      ["اگر دیوارها بازتابندهٔ کامل صدا باشند، صدا چه می‌شود؟","مدلِ محفظهٔ بی‌اتلاف","یک پالس را در اتاقِ ایدئال دنبال کن و فرضِ حذف جذب و خروج انرژی را بنویس."],
+      ["اگر یک آینهٔ کاملاً بی‌نقص داشته باشیم، تمام نور برمی‌گردد؟","بازتاب ایدئال و پایستگی انرژی","آینهٔ واقعی و مدلِ بازتابندهٔ کامل را با سهم‌های جذب و بازتاب مقایسه کن."],
+      ["اگر جسمی را به دو تکه تقسیم کنیم، سقوطش عوض می‌شود؟","جرم، شکل و مقاومت هوا","مدلِ خلأ را از هوا جدا کن و تغییر شکل قطعه‌ها را روشن نشان بده."],
+      ["اگر دو آهنربا را تا بی‌نهایت نصف کنیم، به یک قطب می‌رسیم؟","محدودیت مدلِ تقسیم آهنربا","چند مرحلهٔ تقسیم شماتیک را نشان بده و قبل از مقیاس اتمی مرز مدل را مشخص کن."],
+      ["اگر همهٔ مسافران هم‌زمان در هواپیما بپرند، هواپیما سبک می‌شود؟","نیروهای داخلی و کل سامانه","فقط یک مدلِ جعبه و جرمِ جهنده بساز و مراحلِ پرش و فرود را جدا نشان بده."],
+      ["اگر بطریِ پُر از آب را در سقوط آزاد سوراخ کنیم، آب چگونه بیرون می‌رود؟","فشار نسبی در سقوط آزاد","دو بطریِ ثابت و در حال سقوط ایدئال را بدون آزمایش واقعی کنار هم نمایش بده."],
+      ["اگر چتر را در خلأ باز کنیم، سقوط را کند می‌کند؟","حذفِ نیروی پسا","یک سقوط را در هوا و یک محفظهٔ خلأ ایدئال، با جرم یکسان، مقایسه کن."]
+    ]}
+  ]
+  </script>
+  <script>
+  (() => {
+    'use strict';
+    const categories = JSON.parse(document.getElementById('physics-data').textContent);
+    const styles = { deep: 'Deep Dive 3D', inside: 'Inside Out' };
+    const fa = n => new Intl.NumberFormat('fa-IR', {useGrouping:false}).format(n);
+    const normalize = value => String(value).normalize('NFKC').replace(/[يى]/g,'ی').replace(/ك/g,'ک').replace(/[\u064B-\u065F\u0670]/g,'').replace(/[\u200c\u200d]/g,' ').replace(/\s+/g,' ').trim().toLowerCase();
+    const escape = value => String(value).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+    const icon = name => `<svg class="icon" aria-hidden="true"><use href="#i-${name}"/></svg>`;
+    const allIdeas = categories.flatMap((category,categoryIndex) => category.ideas.map((row,index) => ({id:`${category.id}-${index+1}`,title:row[0],concept:row[1],scene:row[2],categoryId:category.id,categoryTitle:category.title,categoryIndex,index,style:category.styles[index%category.styles.length],duration:[40,45,50][index%3],hypothetical:category.id==='whatif'})));
+    const ideaById = new Map(allIdeas.map(idea => [idea.id,idea]));
+    const categoryById = new Map(categories.map(category => [category.id,category]));
+    const search = document.getElementById('globalSearch');
+    const dialog = document.getElementById('ideasDialog');
+    const dialogSearch = document.getElementById('dialogSearch');
+    const grid = document.getElementById('ideaGrid');
+    const state = {filter:'all',categoryId:null,savedMode:false,dialogStyle:null};
+    const storageKey = 'physics-ideas-favorites-v1';
+    let favorites = new Set(), storageAvailable = true, toastTimer, spotlightTimer;
+    try { const stored=JSON.parse(localStorage.getItem(storageKey)||'[]'); if(Array.isArray(stored)) favorites=new Set(stored.filter(id => ideaById.has(id))); } catch { storageAvailable=false; }
+    function toast(message){const node=document.getElementById('toast');node.textContent=message;node.classList.add('visible');clearTimeout(toastTimer);toastTimer=setTimeout(()=>node.classList.remove('visible'),2800);}
+    function persist(){try{localStorage.setItem(storageKey,JSON.stringify([...favorites]));return true;}catch{storageAvailable=false;return false;}}
+    function updateCount(){document.getElementById('savedCount').textContent=fa(favorites.size);document.querySelectorAll('[data-action="favorites"]').forEach(button=>button.setAttribute('aria-label',`ذخیره‌های من؛ ${fa(favorites.size)} ایده`));}
+    function ideaMatches(idea,query){return normalize(`${idea.title} ${idea.concept} ${idea.scene} ${idea.categoryTitle} ${styles[idea.style]}`).includes(query);}
+    function categoryAllowed(category){return state.filter==='all'||(state.filter==='start'&&category.start)||category.styles.includes(state.filter);}
+    function matchingIdeas(category,query){const style=['deep','inside'].includes(state.filter)?state.filter:null;const ideas=allIdeas.filter(idea=>idea.categoryId===category.id&&(!style||idea.style===style));if(!query)return ideas;const categoryText=normalize(`${category.title} ${category.description} ${category.tags.join(' ')}`);return categoryText.includes(query)?ideas:ideas.filter(idea=>ideaMatches(idea,query));}
+    function renderCategories(){
+      const query=normalize(search.value);document.getElementById('clearGlobal').hidden=!search.value;
+      const visible=categories.filter(categoryAllowed).map(category=>({category,ideas:matchingIdeas(category,query)})).filter(item=>item.ideas.length);
+      document.getElementById('resultCount').innerHTML=`<strong>${fa(visible.length)}</strong> دسته · <strong>${fa(visible.reduce((sum,item)=>sum+item.ideas.length,0))}</strong> ایده${query?' مطابق جست‌وجوی تو':''}`;
+      document.getElementById('categoryGrid').innerHTML=visible.length?visible.map(({category,ideas})=>`<button type="button" class="category-card" data-category="${category.id}" style="--accent:${category.accent};--tint:${category.tint}" aria-haspopup="dialog" aria-label="${escape(category.title)}؛ باز کردن ${fa(ideas.length)} ایده"><span class="category-top"><span class="category-symbol">${icon(category.icon)}</span>${category.start?'<span class="recommended">مناسب شروع</span>':''}<span class="category-number">${fa(categories.indexOf(category)+1).padStart(2,'۰')}</span></span><h3>${escape(category.title)}</h3><p>${escape(category.description)}</p><span class="category-tags">${category.tags.map(tag=>`<span>${escape(tag)}</span>`).join('')}</span><span class="category-bottom"><span><strong>${fa(ideas.length)}</strong>${query?'نتیجه از '+fa(category.ideas.length)+' ایده':'ایدهٔ قابل‌ساخت'}</span><span class="category-arrow">کشف ایده‌ها ${icon('arrow')}</span></span></button>`).join(''):`<div class="empty">${icon('search')}<h3>این سؤال هنوز در اطلس نیست.</h3><p>یک واژهٔ ساده‌تر امتحان کن؛ مثلاً «آب»، «نور» یا «حرکت».</p><button class="btn btn-light" data-action="reset">پاک کردن جست‌وجو و فیلترها</button></div>`;
+    }
+    function sourceIdeas(){return state.savedMode?allIdeas.filter(idea=>favorites.has(idea.id)):allIdeas.filter(idea=>idea.categoryId===state.categoryId&&(!state.dialogStyle||idea.style===state.dialogStyle));}
+    function filteredDialogIdeas(){const query=normalize(dialogSearch.value),category=categoryById.get(state.categoryId);if(!query)return sourceIdeas();if(!state.savedMode&&category&&normalize(`${category.title} ${category.description} ${category.tags.join(' ')}`).includes(query))return sourceIdeas();return sourceIdeas().filter(idea=>ideaMatches(idea,query));}
+    function story(idea){return [
+      ['۰–۳','قلاب',`با این سؤال و یک تصویرِ بی‌جواب شروع کن: «${idea.title}»`],
+      ['۳–۱۲','صحنه',idea.scene],
+      ['۱۲–۳۵','توضیح',`مفهوم «${idea.concept}» را به یک رابطهٔ علت و معلولی محدود کن؛ هر بار فقط یک عامل را تغییر بده.`],
+      ['۳۵–پایان','پاسخ',`به همان تصویر اول برگرد، پاسخِ بررسی‌شده را آشکار کن و با یک مقایسهٔ کوتاه تمام کن.${idea.hypothetical?' فرض‌های غیرواقعی را در خود ویدئو هم نشان بده.':''}`]
+    ];}
+    function renderIdea(idea){const saved=favorites.has(idea.id);return `<article class="idea-card" id="idea-${idea.id}"><div class="idea-main"><div class="idea-top"><span>${state.savedMode?escape(idea.categoryTitle):'ایدهٔ '+fa(idea.index+1).padStart(2,'۰')}${idea.hypothetical?' · فرضی':''}</span><span class="idea-style">${styles[idea.style]}</span></div><h3>${escape(idea.title)}</h3><p class="idea-concept">${escape(idea.concept)}</p><p class="idea-scene">${escape(idea.scene)}</p><div class="idea-actions"><button class="save-btn" data-save="${idea.id}" aria-pressed="${saved}" aria-label="${saved?'حذف از ذخیره‌ها':'ذخیرهٔ ایده'}: ${escape(idea.title)}">${icon('bookmark')}<span>${saved?'ذخیره شد':'ذخیره'}</span></button><button data-copy="${idea.id}" aria-label="کپی ایده: ${escape(idea.title)}">${icon('copy')}کپی</button><span class="idea-time">پیشنهاد: ${fa(idea.duration)} ثانیه</span></div></div><details class="idea-detail"><summary>طرح روایت و صحنه</summary><div class="story-content">${story(idea).map(([time,label,text])=>`<div class="beat"><b>${time}</b><span><strong>${label}:</strong> ${escape(text)}</span></div>`).join('')}<div class="brief-foot">قالب پیشنهادی: ${styles[idea.style]} · زمان‌بندی تقریبی است؛ وضوحِ توضیح را فدای پر کردن ثانیه‌ها نکن.</div></div></details></article>`;}
+    function renderIdeas(){
+      const visible=filteredDialogIdeas(),total=sourceIdeas().length;
+      document.getElementById('dialogResult').textContent=`${fa(visible.length)} ایده${visible.length!==total?' از '+fa(total):''}${state.savedMode?' ذخیره‌شده':''}`;
+      document.getElementById('showAllBtn').hidden=state.savedMode||(!dialogSearch.value&&!state.dialogStyle);
+      document.getElementById('dialogRandom').disabled=!visible.length;
+      document.getElementById('exportBtn').disabled=!total;
+      grid.innerHTML=visible.length?visible.map(renderIdea).join(''):`<div class="empty ${state.savedMode?'favorite-empty':''}">${icon(state.savedMode?'bookmark':'search')}<h3>${state.savedMode&&!total?'هنوز ایده‌ای ذخیره نکرده‌ای.':'ایده‌ای با این عبارت پیدا نشد.'}</h3><p>${state.savedMode&&!total?'از داخل دسته‌ها، نشان ذخیرهٔ ایده‌های موردعلاقه‌ات را بزن.':'عبارت جست‌وجو را کوتاه‌تر کن یا همهٔ ایده‌ها را نمایش بده.'}</p><button class="btn btn-light" data-action="${state.savedMode&&!total?'close':'show-all'}">${state.savedMode&&!total?'برگشت به دسته‌ها':'نمایش همهٔ ایده‌ها'}</button></div>`;
+    }
+    function openDialog({categoryId=null,savedMode=false,query='',focusIdea=null,style=null}={}){
+      state.categoryId=categoryId;state.savedMode=savedMode;state.dialogStyle=style;dialogSearch.value=query;
+      const category=categoryById.get(categoryId),mark=document.getElementById('dialogIcon');
+      mark.style.background=category?category.tint:'#e8efdb';mark.style.color=category?category.accent:'#557847';mark.innerHTML=icon(savedMode?'bookmark':category.icon);
+      document.getElementById('dialogEyebrow').textContent=savedMode?'انتخاب‌های تو برای ساخت بعدی':`قلمرو ${fa(categories.indexOf(category)+1)} از ${fa(categories.length)} · فیزیک روزمره`;
+      document.getElementById('dialogTitle').textContent=savedMode?'ذخیره‌های من':category.title;
+      document.getElementById('dialogDesc').textContent=savedMode?'ایده‌های منتخب تو، در یک جای خلوت. از آن‌ها یک فهرست کوچک برای نوبت بعدی تولید بساز.':category.description+' هر کارت یک سؤال، یک پیشنهاد تصویری و یک طرح روایت کوتاه دارد.';
+      dialogSearch.placeholder=savedMode?'جست‌وجو در ایده‌های ذخیره‌شده…':'جست‌وجو در ایده‌های این دسته…';
+      document.getElementById('exportBtn').hidden=!savedMode;document.getElementById('copyFallback').hidden=true;
+      renderIdeas();if(!dialog.open){dialog.showModal();document.body.classList.add('modal-open');}dialog.scrollTop=0;
+      if(focusIdea)requestAnimationFrame(()=>spotlight(focusIdea));
+    }
+    function closeDialog(){if(dialog.open)dialog.close();}
+    function pick(list){if(!list.length)return null;return list[Math.floor(Math.random()*list.length)];}
+    function spotlight(id){const card=document.getElementById('idea-'+id);if(!card)return;document.querySelectorAll('.spotlight').forEach(node=>node.classList.remove('spotlight'));card.querySelector('details').open=true;card.classList.add('spotlight');card.setAttribute('tabindex','-1');card.focus({preventScroll:true});card.scrollIntoView({behavior:window.matchMedia('(prefers-reduced-motion: reduce)').matches?'instant':'smooth',block:'center'});clearTimeout(spotlightTimer);spotlightTimer=setTimeout(()=>card.classList.remove('spotlight'),3600);}
+    function toggleFavorite(id){if(!ideaById.has(id))return;const removing=favorites.has(id);removing?favorites.delete(id):favorites.add(id);const persisted=persist();updateCount();if(state.savedMode){const previousScroll=dialog.scrollTop;renderIdeas();dialog.scrollTop=previousScroll;}else document.querySelectorAll(`[data-save="${id}"]`).forEach(button=>{button.setAttribute('aria-pressed',String(!removing));button.setAttribute('aria-label',`${removing?'ذخیرهٔ ایده':'حذف از ذخیره‌ها'}: ${ideaById.get(id).title}`);button.querySelector('span').textContent=removing?'ذخیره':'ذخیره شد';});toast(persisted?(removing?'ایده از ذخیره‌ها برداشته شد.':'برای نوبت بعدی ساخت ذخیره شد.'):'ذخیره شد؛ مرورگر نگهداری دائمی را در این حالت اجازه نمی‌دهد.');}
+    function brief(idea){return `# ${idea.title}\n\nدسته: ${idea.categoryTitle}\nمفهوم: ${idea.concept}\nسبک پیشنهادی: ${styles[idea.style]}\nمدت پیشنهادی: ${fa(idea.duration)} ثانیه\n\n## صحنهٔ اصلی\n${idea.scene}\n\n## طرح روایت\n${story(idea).map(([time,label,text])=>`- ${time} ثانیه — ${label}: ${text}`).join('\n')}\n\nیادداشت: پاسخ علمی، منبع و فرض‌های سناریو پیش از تولید بررسی شود.\n`;}
+    async function copyIdea(id){const idea=ideaById.get(id);if(!idea)return;const text=brief(idea);try{if(!navigator.clipboard?.writeText)throw new Error('clipboard unavailable');await navigator.clipboard.writeText(text);toast('ایده و طرح روایت کپی شد.');}catch{const box=document.getElementById('copyFallback'),input=document.getElementById('copyText');box.hidden=false;input.value=text;input.focus();input.select();try{if(document.execCommand('copy')){box.hidden=true;toast('ایده و طرح روایت کپی شد.');return;}}catch{}box.scrollIntoView({block:'center'});toast('متن انتخاب شده؛ با گزینهٔ کپی مرورگر آن را بردار.');}}
+    function exportFavorites(){const selected=allIdeas.filter(idea=>favorites.has(idea.id));if(!selected.length)return;const text=`# ایده‌های منتخب — پشتِ اتفاق‌ها\n\nتعداد: ${fa(selected.length)} ایده\n\n`+selected.map(brief).join('\n---\n\n');const blob=new Blob(['\uFEFF'+text],{type:'text/markdown;charset=utf-8'}),url=URL.createObjectURL(blob),anchor=document.createElement('a');anchor.href=url;anchor.download='physics-saved-ideas.md';document.body.append(anchor);anchor.click();anchor.remove();setTimeout(()=>URL.revokeObjectURL(url),2000);toast('خروجی ایده‌های منتخب آماده شد.');}
+    function randomIdea(){const idea=pick(allIdeas);if(idea)openDialog({categoryId:idea.categoryId,focusIdea:idea.id});}
+    document.addEventListener('click',event=>{
+      const target=event.target.closest('button,a[data-action]');if(!target)return;
+      if(target.dataset.category){const category=categoryById.get(target.dataset.category);openDialog({categoryId:category.id,query:search.value,style:['deep','inside'].includes(state.filter)?state.filter:null});return;}
+      if(target.dataset.filter){state.filter=target.dataset.filter;document.querySelectorAll('[data-filter]').forEach(button=>{const active=button.dataset.filter===state.filter;button.classList.toggle('active',active);button.setAttribute('aria-pressed',String(active));});renderCategories();return;}
+      if(target.dataset.save){toggleFavorite(target.dataset.save);return;}
+      if(target.dataset.copy){copyIdea(target.dataset.copy);return;}
+      switch(target.dataset.action){
+        case 'favorites':openDialog({savedMode:true});break;
+        case 'close':event.preventDefault();closeDialog();break;
+        case 'random':randomIdea();break;
+        case 'featured':openDialog({categoryId:'light',focusIdea:'light-1'});break;
+        case 'clear-search':search.value='';renderCategories();search.focus();break;
+        case 'reset':search.value='';state.filter='all';document.querySelectorAll('[data-filter]').forEach(button=>{const active=button.dataset.filter==='all';button.classList.toggle('active',active);button.setAttribute('aria-pressed',String(active));});renderCategories();search.focus();break;
+        case 'show-all':dialogSearch.value='';state.dialogStyle=null;renderIdeas();dialogSearch.focus();break;
+        case 'dialog-random':{const idea=pick(filteredDialogIdeas());if(idea)spotlight(idea.id);break;}
+        case 'export':exportFavorites();break;
+      }
+    });
+    search.addEventListener('input',renderCategories);dialogSearch.addEventListener('input',()=>{document.getElementById('copyFallback').hidden=true;renderIdeas();});
+    dialog.addEventListener('click',event=>{if(event.target===dialog){const rect=dialog.getBoundingClientRect();if(event.clientX<rect.left||event.clientX>rect.right||event.clientY<rect.top||event.clientY>rect.bottom)closeDialog();}});
+    dialog.addEventListener('close',()=>{document.body.classList.remove('modal-open');document.getElementById('copyFallback').hidden=true;});
+    document.addEventListener('keydown',event=>{const typing=/input|textarea|select/i.test(document.activeElement?.tagName)||document.activeElement?.isContentEditable;if(event.key==='/'&&!typing){event.preventDefault();(dialog.open?dialogSearch:search).focus();}});
+    window.addEventListener('storage',event=>{if(event.key!==storageKey)return;try{const stored=JSON.parse(event.newValue||'[]');if(!Array.isArray(stored))return;favorites=new Set(stored.filter(id=>ideaById.has(id)));updateCount();if(dialog.open)renderIdeas();}catch{}});
+    document.getElementById('totalIdeas').textContent=fa(allIdeas.length);document.getElementById('totalCategories').textContent=fa(categories.length);updateCount();renderCategories();
+  })();
+  </script>
+</body>
+</html>
