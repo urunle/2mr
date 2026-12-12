@@ -887,7 +887,11 @@
       const url=endpoint==='favorites'?cloudURL.replace('physics_shared_records','physics_shared_favorites'):cloudURL;
       const response=await fetch(url+suffix,{...requestOptions,cache:'no-store',headers:{apikey:cloudKey,'Content-Type':'application/json',...options.headers},signal:AbortSignal.timeout(12000)});
       if(!response.ok){const error=new Error('cloud');error.status=response.status;throw error;}
-      return response.status===204?null:response.json();
+      // PostgREST can return 201 with an empty body for return=minimal.
+      // A successful write must not become a connection failure while parsing it.
+      if(response.status===204)return null;
+      const body=await response.text();
+      return body.trim()?JSON.parse(body):null;
     }
     async function syncCloud(){
       if(cloud.busy||cloud.uploading)return;
@@ -897,6 +901,7 @@
         // Read first: an old browser cache must never overwrite existing shared edits.
         const rows=await cloudRequest('?select=idea_id,language,value&order=idea_id,language&limit=1000');
         const savedRows=await cloudRequest('?select=idea_id,saved&limit=1000',{endpoint:'favorites'});
+        const previousFavorites=new Set(favorites);
         favorites=new Set(savedRows.filter(row=>row.saved&&ideaById.has(row.idea_id)).map(row=>row.idea_id));
         for(const [id,saved] of cloud.favoritePending)saved?favorites.add(id):favorites.delete(id);
         cloud.favoriteBaseline=new Set(favorites);updateCount();
@@ -932,12 +937,31 @@
         }
         cloud.connected=true;
         if(activeChanged&&studio.open){clearTimeout(workspace.saveTimer);showProductionLanguage();}
-        if(dialog.open&&!studio.open){const scroll=dialog.scrollTop;renderIdeas();dialog.scrollTop=scroll;}
+        const favoritesChanged=previousFavorites.size!==favorites.size||[...previousFavorites].some(id=>!favorites.has(id));
+        if(dialog.open&&!studio.open&&state.savedMode&&favoritesChanged){
+          const scroll=dialog.scrollTop;
+          const expanded=[...grid.querySelectorAll('.idea-card details[open]')].map(node=>node.closest('.idea-card').id);
+          renderIdeas();
+          for(const id of expanded){const details=document.getElementById(id)?.querySelector('details');if(details)details.open=true;}
+          dialog.scrollTop=scroll;
+        }else if(favoritesChanged){
+          document.querySelectorAll('[data-save]').forEach(button=>{
+            const saved=favorites.has(button.dataset.save),idea=ideaById.get(button.dataset.save);
+            button.setAttribute('aria-pressed',String(saved));
+            button.setAttribute('aria-label',`${saved?'حذف از ذخیره‌ها':'ذخیرهٔ ایده'}: ${idea.title}`);
+            button.querySelector('span').textContent=saved?'ذخیره شد':'ذخیره';
+          });
+        }
         cloudStatus(cloud.pending.size||cloud.favoritePending.size||cloud.uploading?'در حال ذخیرهٔ آنلاین؛ پیش از بستن صفحه منتظر تأیید بمانید.':'همهٔ تغییرات آنلاین ذخیره شد؛ متن‌ها، ذخیره‌ها و صداها مشترک‌اند.');
       }catch(error){
         cloud.connected=false;
         cloudStatus(error.status===404?'همگام‌سازی فعال نیست؛ فایل جدید supabase-setup.sql را در SQL Editor پروژه اجرا کنید.':error.status===401||error.status===403?'دسترسی فضای مشترک برقرار نشد؛ کلید و مجوزهای جدول را بررسی کنید.':'ذخیرهٔ آنلاین تأیید نشد؛ صفحه را نبندید. چیزی روی دستگاه ذخیره نمی‌شود؛ تلاش مجدد ادامه دارد.');
-      }finally{cloud.busy=false;updateOnlineControls();}
+      }finally{
+        cloud.busy=false;updateOnlineControls();
+        if(cloud.connected&&(cloud.pending.size||cloud.favoritePending.size)){
+          clearTimeout(cloud.timer);cloud.timer=setTimeout(syncCloud,100);
+        }
+      }
     }
     const stripMarks=value=>String(value).normalize('NFC').replace(/[\u064B-\u065F\u0670]/g,'');
     const punctuationParts=value=>String(value).match(/[^.!?؟]+[.!?؟]+|[^.!?؟]+$/g)?.map(part=>part.trim()).filter(Boolean)||[];
