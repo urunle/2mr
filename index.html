@@ -36,6 +36,41 @@
     @media(max-width:480px){#productionDialog{width:calc(100% - 16px);max-height:calc(100dvh - 16px)}.production-head h2{font-size:16px}.production-pane{padding:14px}.production-script{font-size:13px;padding:12px}.production-fields{gap:8px}.production-caption{font-size:10px}.timeline-panel{padding:13px}.timeline-row{grid-template-columns:1fr;padding:12px;gap:10px}.timeline-clock{flex-direction:row;flex-wrap:wrap;align-items:center;gap:6px}.timeline-clock strong{width:100%;text-align:left}.timeline-clock label{flex:1;min-width:80px}.timeline-clock button{flex:1}.timeline-visual{grid-column:auto}.timeline-speech{font-size:12px}.production-footer{align-items:flex-start;flex-direction:column;gap:8px}.production-tab{padding:8px 12px}.production-prompt{font-size:10px}.production-pane-head{gap:7px}.production-pane h3{font-size:13px}}
     .production-fields{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.production-fields label{min-width:0;overflow-wrap:anywhere}.production-fields input,.production-fields select{width:100%;max-width:100%}
     @media(max-width:480px){.production-fields{grid-template-columns:1fr}}
+    /* Four independent production boards */
+    .pipeline-tabs{display:flex;gap:8px;flex-wrap:wrap;margin-block:22px 16px}
+    .pipeline-tab{display:inline-flex;align-items:center;gap:8px;border:1px solid var(--line);background:var(--paper);border-radius:13px;padding:10px 14px;font-size:11px;font-weight:900;color:var(--ink);min-height:44px}
+    .pipeline-tab:hover{border-color:#9bb184}
+    .pipeline-tab.active{background:var(--green);border-color:var(--green);color:#fff}
+    .pipeline-tab .tab-num{display:grid;place-items:center;width:22px;height:22px;border-radius:7px;background:#eef3e5;color:#5b724c;font-size:9px}
+    .pipeline-tab.active .tab-num{background:#d8f379;color:var(--green)}
+    .pipeline-tab .tab-count{min-width:22px;padding:0 6px;border-radius:6px;background:#edf1e7;color:#5d7150;font-size:9px;line-height:22px;text-align:center}
+    .pipeline-tab.active .tab-count{background:#ffffff2b;color:#fff}
+    .pipeline-panel{display:block}
+    .pipeline-panel[hidden]{display:none!important}
+    .board-head{display:flex;align-items:flex-end;justify-content:space-between;gap:18px;margin-block:6px 14px}
+    .board-head h3{font-size:19px;margin:0 0 3px}
+    .board-head p{font-size:10px;color:var(--muted);margin:0;line-height:2}
+    .board-total{font-size:10px;color:#6f8064;white-space:nowrap;background:#edf2e6;border:1px solid #e0e8d6;border-radius:8px;padding:5px 9px}
+    .board-toolbar{display:flex;align-items:center;gap:9px;flex-wrap:wrap;margin-bottom:16px}
+    .board-toolbar .searchbox{min-width:220px;height:45px;flex:1}
+    .board-toolbar .btn{min-height:45px;font-size:10px;padding:8px 13px}
+    .board-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+    .board-grid .idea-card{background:var(--paper)}
+    .board-grid .idea-card h3{font-size:13px}
+    .board-grid .idea-scene{min-height:0}
+    .board-card-badges{display:flex;flex-wrap:wrap;gap:5px;margin-top:10px}
+    .board-badge{font-size:8px;font-weight:800;border-radius:6px;padding:2px 7px;background:#eef3e6;color:#5c714d;border:1px solid #e1e9d7}
+    .board-badge.audio{background:#e7f0fb;border-color:#d6e5f8;color:#3c5f84}
+    .board-badge.video{background:#f3e9fb;border-color:#e7d8f6;color:#68467f}
+    .board-badge.trash{background:#fbece7;border-color:#f4d9cf;color:#8b4b36}
+    .idea-actions a{display:inline-flex;align-items:center;justify-content:center;gap:5px;padding:6px 9px;border:1px solid #e0e7d8;border-radius:8px;background:#fff;font-size:9px;font-weight:800;min-height:33px}
+    .idea-actions .trash-btn{color:#9b4a35;border-color:#efd6cc;background:#fff8f5}
+    .idea-actions .trash-btn:hover{background:#fdece5}
+    .idea-actions .trash-btn .icon{width:14px;height:14px}
+    .production-video{width:100%;max-height:330px;margin-top:10px;border-radius:11px;background:#10231d}
+    .video-panel .production-pane-head{margin-bottom:4px}
+    @media(max-width:1050px){.board-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+    @media(max-width:760px){.board-grid{grid-template-columns:1fr}.board-head{align-items:flex-start;flex-direction:column;gap:7px}.pipeline-tab{font-size:10px;padding:8px 10px}.board-toolbar .searchbox{flex-basis:100%}}
   </style>
 </head>
 <body>
@@ -50,6 +85,7 @@
     <symbol id="i-spark" viewBox="0 0 24 24"><path d="m12 2 2.6 7.4L22 12l-7.4 2.6L12 22l-2.6-7.4L2 12l7.4-2.6ZM20 2v4m-2-2h4"/></symbol>
     <symbol id="i-down" viewBox="0 0 24 24"><path d="M12 3v13m-5-5 5 5 5-5M4 17v4h16v-4"/></symbol>
     <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12 4 4L19 6"/></symbol>
+    <symbol id="i-trash" viewBox="0 0 24 24"><path d="M3 6h18M8 6V4h8v2m-9 0 1 15h8l1-15M10 10v7m4-7v7"/></symbol>
     <symbol id="i-motion" viewBox="0 0 24 24"><path d="M3 18h18M3 6h5M1 10h5m-3 4h3m4 2 4-12 6 5-5 3"/><circle cx="10" cy="16" r="2"/></symbol>
     <symbol id="i-light" viewBox="0 0 24 24"><path d="m12 3 9 17H3Zm-11 9h7m8 0 7-5m-7 7 7-1m-6 3 6 4"/></symbol>
     <symbol id="i-sound" viewBox="0 0 24 24"><path d="M3 9h4l5-5v16l-5-5H3Zm13-1a6 6 0 0 1 0 8m3-11a10 10 0 0 1 0 14"/></symbol>
@@ -93,10 +129,36 @@
       </div>
     </section>
     <div class="start-note"><span class="note-icon"><svg class="icon" aria-hidden="true"><use href="#i-spark"/></svg></span><div><strong>لازم نیست از همه‌چیز شروع کنی.</strong><p>یک دسته، سه ایده، یک قالب تصویری. برای پیدا کردن مسیرت همین کافی‌ست.</p></div><div class="note-end"><span>۱</span>انتخاب<span>۲</span>روایت<span>۳</span>ساخت</div></div>
-    <section class="catalog" id="catalog" aria-labelledby="catalogTitle"><div class="section-head"><div><div class="section-kicker">کتابخانهٔ ایده‌ها</div><h2 id="catalogTitle">کدام گوشهٔ جهان را باز کنیم؟</h2><p>روی هر کارت بزن؛ ۲۴ سؤال، صحنه و مسیر روایت منتظر توست.</p></div><span class="section-index">THE CURIOSITY INDEX — 01 / 12</span></div>
-      <div class="toolbar"><div class="searchbox"><svg class="icon" aria-hidden="true"><use href="#i-search"/></svg><label class="sr-only" for="globalSearch">جست‌وجو در تمام دسته‌ها و ایده‌ها</label><input id="globalSearch" type="search" placeholder="دنبال چی می‌گردی؟ مثلاً: آینه، آسانسور، ماه…" autocomplete="off"><button class="clear-search" id="clearGlobal" data-action="clear-search" aria-label="پاک کردن جست‌وجو" hidden><svg class="icon" aria-hidden="true"><use href="#i-close"/></svg></button><kbd aria-hidden="true">/</kbd></div><div class="filter-chips" id="filters" role="group" aria-label="فیلتر دسته‌ها"><button class="chip active" data-filter="all" aria-pressed="true">همهٔ دسته‌ها</button><button class="chip" data-filter="start" aria-pressed="false">مناسب شروع</button><button class="chip" data-filter="deep" aria-pressed="false" dir="ltr">Deep Dive 3D</button><button class="chip" data-filter="inside" aria-pressed="false" dir="ltr">Inside Out</button></div></div>
+    <section class="catalog" id="catalog" aria-labelledby="catalogTitle"><div class="section-head"><div><div class="section-kicker">چهار بخش مستقل تولید</div><h2 id="catalogTitle">هر ایده، در بخش خودش</h2><p>ایده‌ها با آپلود صدا و ویدیو خودکار به بخش بعدی می‌روند؛ جست‌وجو و انتخاب شانسی هر بخش فقط در همان بخش است.</p></div><span class="section-index">PRODUCTION PIPELINE — 04 / 04</span></div>
+      <div class="pipeline-tabs" id="pipelineTabs" role="tablist" aria-label="چهار بخش مستقل تولید">
+        <button type="button" class="pipeline-tab active" role="tab" id="boardTab-store" data-board-tab="store" aria-selected="true" aria-controls="boardPanel-store"><span class="tab-num">۰</span><span>مخزن</span><span class="tab-count" id="boardCount-store">۰</span></button>
+        <button type="button" class="pipeline-tab" role="tab" id="boardTab-audio" data-board-tab="audio" aria-selected="false" aria-controls="boardPanel-audio"><span class="tab-num">۱</span><span>کارت‌های صدا گذاری شده (حیدری)</span><span class="tab-count" id="boardCount-audio">۰</span></button>
+        <button type="button" class="pipeline-tab" role="tab" id="boardTab-video" data-board-tab="video" aria-selected="false" aria-controls="boardPanel-video"><span class="tab-num">۲</span><span>کارت‌های ویدیو گذاری شده (پایدار)</span><span class="tab-count" id="boardCount-video">۰</span></button>
+        <button type="button" class="pipeline-tab" role="tab" id="boardTab-trash" data-board-tab="trash" aria-selected="false" aria-controls="boardPanel-trash"><span class="tab-num">۳</span><span>زباله</span><span class="tab-count" id="boardCount-trash">۰</span></button>
+      </div>
       <p id="cloudStatus" role="status" aria-live="polite" style="font-size:12px;color:var(--muted)">در حال اتصال به فضای مشترک…</p>
-      <div class="results-line"><span id="resultCount" aria-live="polite">۱۲ دسته · ۲۸۸ ایده</span><span class="hint"><svg class="icon" aria-hidden="true"><use href="#i-bookmark"/></svg>ایده‌هایی که دوست داری برای بعد نگه دار</span></div><div class="category-grid" id="categoryGrid"></div>
+      <div class="pipeline-panels">
+        <section class="pipeline-panel" id="boardPanel-store" role="tabpanel" aria-labelledby="boardTab-store" data-board-panel="store">
+          <div class="board-head"><div><h3>مخزن</h3><p>ایده‌های تازه؛ هنوز صدا یا ویدیویی ندارند. با آپلود صدا خودکار به بخش بعد می‌روند.</p></div><span class="board-total" id="boardTotal-store">۰ کارت</span></div>
+          <div class="board-toolbar"><div class="searchbox"><svg class="icon" aria-hidden="true"><use href="#i-search"/></svg><label class="sr-only" for="boardSearch-store">جست‌وجو فقط در مخزن</label><input id="boardSearch-store" type="search" data-board-search="store" placeholder="جست‌وجو فقط در مخزن…" autocomplete="off"></div><button type="button" class="btn btn-light" data-board-random="store"><svg class="icon" aria-hidden="true"><use href="#i-shuffle"/></svg>ایدهٔ شانسی در این بخش</button></div>
+          <div class="board-grid" id="boardGrid-store"></div>
+        </section>
+        <section class="pipeline-panel" id="boardPanel-audio" role="tabpanel" aria-labelledby="boardTab-audio" data-board-panel="audio" hidden>
+          <div class="board-head"><div><h3>کارت‌های صدا گذاری شده (حیدری)</h3><p>ایده‌هایی که فایل صوتی برایشان آپلود شده است. با آپلود ویدیو خودکار به بخش بعد می‌روند.</p></div><span class="board-total" id="boardTotal-audio">۰ کارت</span></div>
+          <div class="board-toolbar"><div class="searchbox"><svg class="icon" aria-hidden="true"><use href="#i-search"/></svg><label class="sr-only" for="boardSearch-audio">جست‌وجو فقط در کارت‌های صدا گذاری شده</label><input id="boardSearch-audio" type="search" data-board-search="audio" placeholder="جست‌وجو فقط در این بخش…" autocomplete="off"></div><button type="button" class="btn btn-light" data-board-random="audio"><svg class="icon" aria-hidden="true"><use href="#i-shuffle"/></svg>ایدهٔ شانسی در این بخش</button></div>
+          <div class="board-grid" id="boardGrid-audio"></div>
+        </section>
+        <section class="pipeline-panel" id="boardPanel-video" role="tabpanel" aria-labelledby="boardTab-video" data-board-panel="video" hidden>
+          <div class="board-head"><div><h3>کارت‌های ویدیو گذاری شده (پایدار)</h3><p>ایده‌هایی که فایل ویدیویی هم به آن‌ها افزوده شده است. پس از انتشار، با دکمهٔ سطل زباله به بخش زباله می‌روند.</p></div><span class="board-total" id="boardTotal-video">۰ کارت</span></div>
+          <div class="board-toolbar"><div class="searchbox"><svg class="icon" aria-hidden="true"><use href="#i-search"/></svg><label class="sr-only" for="boardSearch-video">جست‌وجو فقط در کارت‌های ویدیو گذاری شده</label><input id="boardSearch-video" type="search" data-board-search="video" placeholder="جست‌وجو فقط در این بخش…" autocomplete="off"></div><button type="button" class="btn btn-light" data-board-random="video"><svg class="icon" aria-hidden="true"><use href="#i-shuffle"/></svg>ایدهٔ شانسی در این بخش</button></div>
+          <div class="board-grid" id="boardGrid-video"></div>
+        </section>
+        <section class="pipeline-panel" id="boardPanel-trash" role="tabpanel" aria-labelledby="boardTab-trash" data-board-panel="trash" hidden>
+          <div class="board-head"><div><h3>زباله</h3><p>ایده‌های مصرف‌شده؛ فایل‌های صوتی و ویدیویی‌شان پاک شده و از چرخهٔ تولید خارج شده‌اند.</p></div><span class="board-total" id="boardTotal-trash">۰ کارت</span></div>
+          <div class="board-toolbar"><div class="searchbox"><svg class="icon" aria-hidden="true"><use href="#i-search"/></svg><label class="sr-only" for="boardSearch-trash">جست‌وجو فقط در زباله</label><input id="boardSearch-trash" type="search" data-board-search="trash" placeholder="جست‌وجو فقط در زباله…" autocomplete="off"></div><button type="button" class="btn btn-light" data-board-random="trash"><svg class="icon" aria-hidden="true"><use href="#i-shuffle"/></svg>ایدهٔ شانسی در این بخش</button></div>
+          <div class="board-grid" id="boardGrid-trash"></div>
+        </section>
+      </div>
       <noscript><p class="nojs">برای باز کردن دسته‌ها و دیدن ایده‌ها، جاوااسکریپت مرورگر را فعال کنید.</p></noscript>
     </section>
     <section class="workflow" id="workflow" aria-labelledby="workflowTitle"><div class="workflow-intro"><div class="section-kicker">مسیر کوتاهِ تولید</div><h2 id="workflowTitle">یک ایده را بردار.<br>یک داستان دیدنی بساز.</h2><p>قالب را تکرار کن، کشف را نه. هر ویدئو فقط یک سؤال را به یک جواب روشن برساند.</p></div><div class="steps"><div class="step"><div class="step-num">۰۱</div><h3>سؤال را انتخاب کن</h3><p>از یک اتفاق ملموس شروع کن؛ چیزی که بیننده می‌شناسد.</p></div><div class="step"><div class="step-num">۰۲</div><h3>جواب را بررسی کن</h3><p>منبع معتبر پیدا کن و فرض‌های سناریو را مشخص کن.</p></div><div class="step"><div class="step-num">۰۳</div><h3>با تصویر توضیح بده</h3><p>یک صحنهٔ اصلی، چند حرکت دقیق و یک توضیح کوتاه.</p></div><div class="step"><div class="step-num">۰۴</div><h3>دسته‌ای بساز</h3><p>سه متن را آماده کن، بعد سراغ صدا و رندر برو.</p></div></div></section>
@@ -114,6 +176,7 @@
       </section>
       <section class="production-pane"><div class="production-pane-head"><h3>۲. پرامپت کامل ساخت ویژوال</h3><span class="production-badge" dir="ltr">Plain English</span></div><p>این متن را به کلادِ مجهز به اسکیل بده. تولید صدا، موزیک و کپشن در آن غیرفعال است. متن ضروریِ داخل صحنه فقط انگلیسی است.</p><label for="visualPrompt" class="sr-only">پرامپت انگلیسی ساخت ویژوال</label><textarea id="visualPrompt" class="production-prompt" dir="ltr" lang="en" readonly spellcheck="false"></textarea><div class="production-buttons"><button type="button" class="btn btn-dark" data-studio-copy="prompt">کپی پرامپت ویژوال</button><button type="button" class="btn btn-light" data-studio-download="prompt">دریافت پرامپت</button><button type="button" class="btn btn-light" data-studio-download="manifest">دریافت فایل زمان‌بندی</button></div><div class="production-note">انتخاب صدا در این صفحه فقط برای خواندن زمان و گوش دادن است؛ فایلی به جایی فرستاده نمی‌شود. برای هم‌ترازی دقیق، صدا و فایل زمان‌بندی را جداگانه در اختیار کلاد هم بگذار.</div></section>
       <section class="timeline-panel"><h3>۳. زمان‌بندی صحنه‌ها و نریشن</h3><p class="timeline-intro">اول صدای همین متن را بساز. موقع شنیدن، پایان هر بند را با دکمهٔ «ثبت از پخش» یا عدد ثانیه مشخص کن. آخرین صحنه دقیقاً با پایان صدا تمام می‌شود.</p><div class="timeline-tools"><label class="file-picker">ورود زمان‌بندی دقیق<input id="alignmentFile" type="file" accept=".json,.srt,application/json,text/plain" aria-label="ورود فایل زمان‌بندی JSON یا SRT"></label><button type="button" class="btn btn-light" data-studio-action="estimate">بازگشت به تقسیم تقریبی</button><span class="muted" id="timelineSummary"></span></div><div id="productionTimeline" class="timeline-list"></div></section>
+      <section class="timeline-panel video-panel"><div class="production-pane-head"><h3>۴. ویدیوی نهایی</h3><span class="production-badge" id="videoBadge">بدون ویدیو</span></div><p class="timeline-intro">فایل ویدیوی همین زبان را آپلود کن. با آپلود، کارت خودکار از بخش صدا به بخش «کارت‌های ویدیو گذاری شده» می‌رود. برای پاک کردن کامل فایل‌ها و انتقال کارت به زباله، از دکمهٔ سطل زباله روی کارت استفاده کن.</p><div class="production-buttons"><label class="file-picker"><svg class="icon" aria-hidden="true"><use href="#i-down"/></svg>انتخاب ویدیوی نهایی<input id="videoFile" type="file" accept="video/*,.mp4,.webm,.mov,.mkv" aria-label="انتخاب فایل ویدیوی نهایی همین زبان"></label><a id="videoLink" class="btn btn-light" target="_blank" rel="noopener" hidden>باز کردن ویدیو</a></div><span id="videoName" class="audio-name"></span><video id="videoPlayer" class="production-video" controls preload="metadata" hidden></video><p class="production-note" id="videoStatus">آپلود ویدیو نیاز به فعال بودن فضای ویدیو در Supabase دارد. اگر خطای فضا دیدی، فایل SQL جدید را یک بار اجرا کن.</p></section>
     </div></div><details class="production-help"><summary>تفاوت برآورد، طول واقعی صدا و زمان‌بندی تأییدشده چیه؟</summary><p>برآورد با تعداد واژه و سرعت فرضی حساب می‌شود. انتخاب فایل صوتی، طول کل را دقیق می‌کند، ولی مرز جمله‌ها هنوز تقریبی است. با ثبت زمان پایان بندها یا ورود فایل هم‌ترازیِ مطابق همین متن، مرزها هم تأیید می‌شوند. فایل زمان‌بندیِ دریافتی را می‌توانی در کلاد اصلاح کنی و دوباره وارد کنی. فایل زیرنویس فقط مرجع زمان است؛ کپشنی روی ویدئو ساخته نمی‌شود.</p></details><div class="production-copy-fallback" id="productionCopyFallback" hidden><label for="productionCopyText" class="production-label">متن انتخاب شده؛ با گزینهٔ کپی مرورگر بردار.</label><textarea id="productionCopyText" class="copy-fallback" readonly></textarea></div><footer class="production-footer"><span id="productionCloudStatus" role="status">در حال اتصال به فضای مشترک…</span><button type="button" class="btn btn-dark" data-studio-download="bundle">دریافت بستهٔ هر دو زبان</button></footer>
   </dialog>
   <script id="physics-data" type="application/json">
@@ -801,23 +864,94 @@
     const allIdeas = categories.flatMap((category,categoryIndex) => category.ideas.map((row,index) => ({id:`${category.id}-${index+1}`,title:row[0],concept:row[1],scene:row[2],categoryId:category.id,categoryTitle:category.title,categoryIndex,index,style:category.styles[index%category.styles.length],duration:[40,45,50][index%3],hypothetical:category.id==='whatif'})));
     const ideaById = new Map(allIdeas.map(idea => [idea.id,idea]));
     const categoryById = new Map(categories.map(category => [category.id,category]));
-    const search = document.getElementById('globalSearch');
     const dialog = document.getElementById('ideasDialog');
     const dialogSearch = document.getElementById('dialogSearch');
     const grid = document.getElementById('ideaGrid');
-    const state = {filter:'all',categoryId:null,savedMode:false,dialogStyle:null};
+    const BOARDS = [
+      {id:'store',title:'مخزن',empty:'مخزن خالی است؛ همهٔ ایده‌ها به بخش‌های بعد رفته‌اند.'},
+      {id:'audio',title:'کارت‌های صدا گذاری شده (حیدری)',empty:'هنوز هیچ کارتی صدای آپلودشده ندارد.'},
+      {id:'video',title:'کارت‌های ویدیو گذاری شده (پایدار)',empty:'هنوز هیچ کارتی ویدیوی آپلودشده ندارد.'},
+      {id:'trash',title:'زباله',empty:'زباله خالی است؛ هیچ کارتی مصرف نشده.'}
+    ];
+    const boardMeta = new Map(BOARDS.map(board => [board.id,board]));
+    const state = {filter:'all',categoryId:null,savedMode:false,dialogStyle:null,board:'store',boardQueries:{store:'',audio:'',video:'',trash:''}};
+    let boardSignature='';
     let favorites = new Set(), toastTimer, spotlightTimer;
     function toast(message){const node=document.getElementById('toast');node.textContent=message;node.classList.add('visible');clearTimeout(toastTimer);toastTimer=setTimeout(()=>node.classList.remove('visible'),2800);}
     function persist(){for(const id of ideaById.keys())if(favorites.has(id)!==cloud.favoriteBaseline.has(id))cloud.favoritePending.set(id,favorites.has(id));cloud.favoriteBaseline=new Set(favorites);cloudStatus('در انتظار ذخیرهٔ آنلاین…');syncCloud();return true;}
     function updateCount(){document.getElementById('savedCount').textContent=fa(favorites.size);document.querySelectorAll('[data-action="favorites"]').forEach(button=>button.setAttribute('aria-label',`ذخیره‌های من؛ ${fa(favorites.size)} ایده`));}
     function ideaMatches(idea,query){return normalize(`${idea.title} ${idea.concept} ${idea.scene} ${idea.categoryTitle} ${styles[idea.style]}`).includes(query);}
-    function categoryAllowed(category){return state.filter==='all'||(state.filter==='start'&&category.start)||category.styles.includes(state.filter);}
-    function matchingIdeas(category,query){const style=['deep','inside'].includes(state.filter)?state.filter:null;const ideas=allIdeas.filter(idea=>idea.categoryId===category.id&&(!style||idea.style===style));if(!query)return ideas;const categoryText=normalize(`${category.title} ${category.description} ${category.tags.join(' ')}`);return categoryText.includes(query)?ideas:ideas.filter(idea=>ideaMatches(idea,query));}
-    function renderCategories(){
-      const query=normalize(search.value);document.getElementById('clearGlobal').hidden=!search.value;
-      const visible=categories.filter(categoryAllowed).map(category=>({category,ideas:matchingIdeas(category,query)})).filter(item=>item.ideas.length);
-      document.getElementById('resultCount').innerHTML=`<strong>${fa(visible.length)}</strong> دسته · <strong>${fa(visible.reduce((sum,item)=>sum+item.ideas.length,0))}</strong> ایده${query?' مطابق جست‌وجوی تو':''}`;
-      document.getElementById('categoryGrid').innerHTML=visible.length?visible.map(({category,ideas})=>`<button type="button" class="category-card" data-category="${category.id}" style="--accent:${category.accent};--tint:${category.tint}" aria-haspopup="dialog" aria-label="${escape(category.title)}؛ باز کردن ${fa(ideas.length)} ایده"><span class="category-top"><span class="category-symbol">${icon(category.icon)}</span>${category.start?'<span class="recommended">مناسب شروع</span>':''}<span class="category-number">${fa(categories.indexOf(category)+1).padStart(2,'۰')}</span></span><h3>${escape(category.title)}</h3><p>${escape(category.description)}</p><span class="category-tags">${category.tags.map(tag=>`<span>${escape(tag)}</span>`).join('')}</span><span class="category-bottom"><span><strong>${fa(ideas.length)}</strong>${query?'نتیجه از '+fa(category.ideas.length)+' ایده':'ایدهٔ قابل‌ساخت'}</span><span class="category-arrow">کشف ایده‌ها ${icon('arrow')}</span></span></button>`).join(''):`<div class="empty">${icon('search')}<h3>این سؤال هنوز در اطلس نیست.</h3><p>یک واژهٔ ساده‌تر امتحان کن؛ مثلاً «آب»، «نور» یا «حرکت».</p><button class="btn btn-light" data-action="reset">پاک کردن جست‌وجو و فیلترها</button></div>`;
+    function ideaMedia(idea){
+      const versions=workspace.records[idea.id]||{};
+      const fa=versions.fa||{},en=versions.en||{};
+      return {
+        audio:!!(fa.audioMeta?.path||en.audioMeta?.path),
+        video:!!(fa.videoMeta?.path||en.videoMeta?.path),
+        trashed:!!fa.trashed,
+        videoUrl:sharedVideoURL(fa.videoMeta)||sharedVideoURL(en.videoMeta)
+      };
+    }
+    function ideaBoard(idea){const media=ideaMedia(idea);return media.trashed?'trash':media.video?'video':media.audio?'audio':'store';}
+    function boardIdeas(board){return allIdeas.filter(idea=>ideaBoard(idea)===board);}
+    function boardFiltered(board){
+      const query=normalize(state.boardQueries[board]||''),list=boardIdeas(board);
+      return query?list.filter(idea=>ideaMatches(idea,query)):list;
+    }
+    function renderBoardCounts(){
+      for(const board of BOARDS){
+        const count=document.getElementById('boardCount-'+board.id);
+        if(count)count.textContent=fa(boardIdeas(board.id).length);
+      }
+    }
+    function renderBoardCard(idea){
+      const saved=favorites.has(idea.id),media=ideaMedia(idea);
+      const actions=[
+        `<button class="save-btn" data-save="${idea.id}" aria-pressed="${saved}" aria-label="${saved?'حذف از ذخیره‌ها':'ذخیرهٔ ایده'}: ${escape(idea.title)}">${icon('bookmark')}<span>${saved?'ذخیره شد':'ذخیره'}</span></button>`,
+        `<button data-copy="${idea.id}" aria-label="کپی ایده: ${escape(idea.title)}">${icon('copy')}کپی</button>`
+      ];
+      if(media.videoUrl)actions.push(`<a href="${escape(media.videoUrl)}" target="_blank" rel="noopener">${icon('down')}ویدیو</a>`);
+      if(!media.trashed){
+        actions.push(`<button type="button" class="trash-btn" data-trash="${idea.id}" aria-label="پاک کردن فایل‌ها و انتقال به زباله: ${escape(idea.title)}">${icon('trash')}</button>`);
+        actions.push(`<button type="button" class="production-launch" data-production="${idea.id}" aria-haspopup="dialog">${icon('spark')}نریشن و پرامپت</button>`);
+      }
+      const badge=media.trashed?'<span class="board-badge trash">مصرف‌شده / زباله</span>':media.video?'<span class="board-badge video">ویدیو آپلود شده</span>':media.audio?'<span class="board-badge audio">صدا آپلود شده</span>':'<span class="board-badge">بدون فایل</span>';
+      return `<article class="idea-card board-card" id="board-idea-${idea.id}"><div class="idea-main"><div class="idea-top"><span>${escape(idea.categoryTitle)} · ایدهٔ ${fa(idea.index+1).padStart(2,'۰')}${idea.hypothetical?' · فرضی':''}</span><span class="idea-style">${styles[idea.style]}</span></div><h3>${escape(idea.title)}</h3><p class="idea-concept">${escape(idea.concept)}</p><p class="idea-scene">${escape(idea.scene)}</p><div class="board-card-badges">${badge}</div><div class="idea-actions">${actions.join('')}</div></div></article>`;
+    }
+    function renderBoard(board){
+      const gridNode=document.getElementById('boardGrid-'+board);if(!gridNode)return;
+      const query=normalize(state.boardQueries[board]||''),all=boardIdeas(board),list=query?all.filter(idea=>ideaMatches(idea,query)):all;
+      const total=document.getElementById('boardTotal-'+board);
+      if(total)total.textContent=query?`${fa(list.length)} از ${fa(all.length)} کارت`:`${fa(all.length)} کارت`;
+      const meta=boardMeta.get(board);
+      gridNode.innerHTML=list.length?list.map(renderBoardCard).join(''):`<div class="empty"><h3>${query?'در این بخش نتیجه‌ای پیدا نشد.':meta.empty}</h3><p>${query?'عبارت جست‌وجو را کوتاه‌تر کن یا جست‌وجوی همین بخش را پاک کن.':'کارت‌ها با آپلود صدا و ویدیو خودکار جابه‌جا می‌شوند.'}</p>${query?`<button class="btn btn-light" data-board-clear="${board}">پاک کردن جست‌وجوی این بخش</button>`:''}</div>`;
+      updateOnlineControls();
+    }
+    function renderBoards(force=false){
+      renderBoardCounts();
+      const signature=allIdeas.map(idea=>{const media=ideaMedia(idea);return media.trashed?'t':media.video?'v':media.audio?'a':'s';}).join('');
+      if(!force&&signature===boardSignature)return;
+      boardSignature=signature;renderBoard(state.board);
+    }
+    function switchBoard(board){
+      if(!boardMeta.has(board))return;
+      state.board=board;
+      document.querySelectorAll('[data-board-tab]').forEach(button=>{const active=button.dataset.boardTab===board;button.classList.toggle('active',active);button.setAttribute('aria-selected',String(active));button.tabIndex=active?0:-1;});
+      document.querySelectorAll('[data-board-panel]').forEach(panel=>{panel.hidden=panel.dataset.boardPanel!==board;});
+      renderBoard(board);
+    }
+    function revealIdea(idea){
+      if(!idea)return;
+      const board=ideaBoard(idea);
+      state.boardQueries[board]='';
+      const input=document.getElementById('boardSearch-'+board);
+      if(input)input.value='';
+      switchBoard(board);
+      requestAnimationFrame(()=>spotlight(idea.id,'board-idea-'));
+    }
+    function randomBoard(board){
+      const list=boardFiltered(board);
+      if(!list.length){toast('در این بخش با این جست‌وجو ایده‌ای پیدا نشد.');return;}
+      spotlight(pick(list).id,'board-idea-');
     }
     function sourceIdeas(){return state.savedMode?allIdeas.filter(idea=>favorites.has(idea.id)):allIdeas.filter(idea=>idea.categoryId===state.categoryId&&(!state.dialogStyle||idea.style===state.dialogStyle));}
     function filteredDialogIdeas(){const query=normalize(dialogSearch.value),category=categoryById.get(state.categoryId);if(!query)return sourceIdeas();if(!state.savedMode&&category&&normalize(`${category.title} ${category.description} ${category.tags.join(' ')}`).includes(query))return sourceIdeas();return sourceIdeas().filter(idea=>ideaMatches(idea,query));}
@@ -846,12 +980,17 @@
     }
     function closeDialog(){if(dialog.open)dialog.close();}
     function pick(list){if(!list.length)return null;return list[Math.floor(Math.random()*list.length)];}
-    function spotlight(id){const card=document.getElementById('idea-'+id);if(!card)return;document.querySelectorAll('.spotlight').forEach(node=>node.classList.remove('spotlight'));card.querySelector('details').open=true;card.classList.add('spotlight');card.setAttribute('tabindex','-1');card.focus({preventScroll:true});card.scrollIntoView({behavior:window.matchMedia('(prefers-reduced-motion: reduce)').matches?'instant':'smooth',block:'center'});clearTimeout(spotlightTimer);spotlightTimer=setTimeout(()=>card.classList.remove('spotlight'),3600);}
+    function spotlight(id,prefix='idea-'){const card=document.getElementById(prefix+id);if(!card)return;document.querySelectorAll('.spotlight').forEach(node=>node.classList.remove('spotlight'));const details=card.querySelector('details');if(details)details.open=true;card.classList.add('spotlight');card.setAttribute('tabindex','-1');card.focus({preventScroll:true});card.scrollIntoView({behavior:window.matchMedia('(prefers-reduced-motion: reduce)').matches?'instant':'smooth',block:'center'});clearTimeout(spotlightTimer);spotlightTimer=setTimeout(()=>card.classList.remove('spotlight'),3600);}
     function toggleFavorite(id){if(!ideaById.has(id)||!canEdit())return;const removing=favorites.has(id);removing?favorites.delete(id):favorites.add(id);persist();updateCount();if(state.savedMode){const previousScroll=dialog.scrollTop;renderIdeas();dialog.scrollTop=previousScroll;}else document.querySelectorAll(`[data-save="${id}"]`).forEach(button=>{button.setAttribute('aria-pressed',String(!removing));button.setAttribute('aria-label',`${removing?'ذخیرهٔ ایده':'حذف از ذخیره‌ها'}: ${ideaById.get(id).title}`);button.querySelector('span').textContent=removing?'ذخیره':'ذخیره شد';});toast('در حال ثبت تغییر در ذخیره‌های مشترک…');}
     function brief(idea){return `# ${idea.title}\n\nدسته: ${idea.categoryTitle}\nمفهوم: ${idea.concept}\n\n## صحنهٔ اصلی\n${idea.scene}\n\n## نریشن فارسی\n${record(idea,'fa').text}\n\n## نریشن انگلیسی\n${record(idea,'en').text}\n\n## زمان‌بندی فارسی\n${story(idea).map(([time,label,text])=>`- ${time} ثانیه، ${label}: ${text}`).join('\n')}\n\n## پرامپتِ ویژوالِ نسخهٔ فارسی\n\n${makePrompt(idea,'fa')}\n\n## پرامپتِ ویژوالِ نسخهٔ انگلیسی\n\n${makePrompt(idea,'en')}\n`;}
     async function copyIdea(id){const idea=ideaById.get(id);if(!idea)return;const text=brief(idea);try{if(!navigator.clipboard?.writeText)throw new Error('clipboard unavailable');await navigator.clipboard.writeText(text);toast('ایده و طرح روایت کپی شد.');}catch{const box=document.getElementById('copyFallback'),input=document.getElementById('copyText');box.hidden=false;input.value=text;input.focus();input.select();try{if(document.execCommand('copy')){box.hidden=true;toast('ایده و طرح روایت کپی شد.');return;}}catch{}box.scrollIntoView({block:'center'});toast('متن انتخاب شده؛ با گزینهٔ کپی مرورگر آن را بردار.');}}
     function exportFavorites(){const selected=allIdeas.filter(idea=>favorites.has(idea.id));if(!selected.length)return;const text=`# ایده‌های منتخب — پشتِ اتفاق‌ها\n\nتعداد: ${fa(selected.length)} ایده\n\n`+selected.map(brief).join('\n---\n\n');const blob=new Blob(['\uFEFF'+text],{type:'text/markdown;charset=utf-8'}),url=URL.createObjectURL(blob),anchor=document.createElement('a');anchor.href=url;anchor.download='physics-saved-ideas.md';document.body.append(anchor);anchor.click();anchor.remove();setTimeout(()=>URL.revokeObjectURL(url),2000);toast('خروجی ایده‌های منتخب آماده شد.');}
-    function randomIdea(){const idea=pick(allIdeas);if(idea)openDialog({categoryId:idea.categoryId,focusIdea:idea.id});}
+    function randomIdea(){
+      const board=state.board==='trash'?'store':state.board;
+      const list=boardFiltered(board);
+      const idea=pick(list.length?list:allIdeas.filter(item=>!ideaMedia(item).trashed));
+      if(idea)revealIdea(idea);
+    }
     const productionData=JSON.parse(document.getElementById('production-data').textContent);
     const studio=document.getElementById('productionDialog');
     const editor=document.getElementById('narrationEditor');
@@ -870,7 +1009,7 @@
     function updateOnlineControls(){
       const disabled=!cloud.ready||!cloud.connected||!navigator.onLine||cloud.uploading;
       studio.querySelectorAll('input,select,textarea:not([readonly]),[data-studio-action="restore"],[data-studio-action="estimate"],[data-studio-stamp]').forEach(node=>node.disabled=disabled||(node.hasAttribute('data-studio-stamp')&&!workspace.audio.has(`${workspace.id}:${workspace.lang}`)));
-      document.querySelectorAll('[data-save]').forEach(node=>node.disabled=disabled);
+      document.querySelectorAll('[data-save],[data-trash]').forEach(node=>node.disabled=disabled);
     }
     function canEdit(){if(cloud.ready&&cloud.connected&&navigator.onLine&&!cloud.uploading)return true;toast('برای ویرایش، اتصال به فضای آنلاین باید برقرار باشد.');return false;}
     function queueWorkspace(){
@@ -952,6 +1091,7 @@
             button.querySelector('span').textContent=saved?'ذخیره شد':'ذخیره';
           });
         }
+        renderBoards();
         cloudStatus(cloud.pending.size||cloud.favoritePending.size||cloud.uploading?'در حال ذخیرهٔ آنلاین؛ پیش از بستن صفحه منتظر تأیید بمانید.':'همهٔ تغییرات آنلاین ذخیره شد؛ متن‌ها، ذخیره‌ها و صداها مشترک‌اند.');
       }catch(error){
         cloud.connected=false;
@@ -1068,11 +1208,17 @@
     function refreshPrompt(){try{const value=record(),error=validateProduction(value);if(error)throw new Error(error);$('visualPrompt').value=makePrompt(ideaById.get(workspace.id),workspace.lang);setProductionError();document.querySelectorAll('[data-studio-copy="prompt"],[data-studio-download="prompt"],[data-studio-download="manifest"],[data-studio-download="bundle"]').forEach(button=>button.disabled=false);}catch(error){$('visualPrompt').value='';setProductionError(error.message);document.querySelectorAll('[data-studio-copy="prompt"],[data-studio-download="prompt"],[data-studio-download="manifest"],[data-studio-download="bundle"]').forEach(button=>button.disabled=true);}}
     function refreshProduction(){renderTimeline();refreshPrompt();persistWorkspace();updateOnlineControls();}
     const audioBucket='physics-audio';
+    const videoBucket='physics-video';
     const storageURL='https://azljdfqgezypcncvskgd.supabase.co/storage/v1';
     function sharedAudioURL(meta){
       const path=meta?.path;
       if(typeof path!=='string'||! /^(motion|light|sound|thermal|fluids|electricity|space|home|transport|sport|machines|whatif)-\d+\/(fa|en)\/[a-zA-Z0-9._-]+$/.test(path))return null;
       return `${storageURL}/object/public/${audioBucket}/${path}`;
+    }
+    function sharedVideoURL(meta){
+      const path=meta?.path;
+      if(typeof path!=='string'||! /^(motion|light|sound|thermal|fluids|electricity|space|home|transport|sport|machines|whatif)-\d+\/(fa|en)\/[a-zA-Z0-9._-]+$/.test(path))return null;
+      return `${storageURL}/object/public/${videoBucket}/${path}`;
     }
     async function uploadSharedAudio(file,id,lang){
       const extension=file.name.split('.').pop().toLowerCase();
@@ -1085,8 +1231,62 @@
       if(!response.ok)throw new Error(response.status===404?'فضای صدا ساخته نشده؛ فایل SQL جدید را اجرا کن.':'آپلود صدا انجام نشد؛ اتصال و مجوزهای فضای صدا را بررسی کن.');
       return path;
     }
+    async function uploadSharedVideo(file,id,lang){
+      const extension=file.name.split('.').pop().toLowerCase();
+      const allowed=['mp4','webm','mov','mkv'];
+      if(!allowed.includes(extension))throw new Error('قالب ویدیو پشتیبانی نمی‌شود؛ MP4 یا WebM انتخاب کن.');
+      if(file.size>200*1024*1024)throw new Error('حجم فایل ویدیو باید حداکثر ۲۰۰ مگابایت باشد.');
+      const mime={mp4:'video/mp4',webm:'video/webm',mov:'video/quicktime',mkv:'video/x-matroska'}[extension];
+      const path=`${id}/${lang}/${crypto.randomUUID()}.${extension}`;
+      const response=await fetch(`${storageURL}/object/${videoBucket}/${path}`,{method:'POST',headers:{apikey:cloudKey,'Content-Type':mime},body:file,signal:AbortSignal.timeout(600000)});
+      if(!response.ok)throw new Error(response.status===404?'فضای ویدیو ساخته نشده؛ فایل SQL جدید را در SQL Editor اجرا کن.':'آپلود ویدیو انجام نشد؛ اتصال و مجوزهای فضای ویدیو را بررسی کن.');
+      return {path,mime};
+    }
+    async function deleteStorageObjects(bucket,paths){
+      if(!paths.length)return;
+      const response=await fetch(`${storageURL}/object/${bucket}`,{method:'DELETE',headers:{apikey:cloudKey,'Content-Type':'application/json'},body:JSON.stringify({prefixes:paths}),signal:AbortSignal.timeout(45000)});
+      if(!response.ok&&response.status!==404)throw new Error(response.status===401||response.status===403?'اجازهٔ پاک کردن فایل‌ها در Supabase فعال نیست؛ فایل SQL جدید را اجرا کن.':'پاک کردن فایل‌ها انجام نشد؛ اتصال را بررسی کن.');
+    }
     function attachPlayer(){player.pause();const key=`${workspace.id}:${workspace.lang}`,url=sharedAudioURL(record().audioMeta);if(url){workspace.audio.set(key,{url});player.hidden=false;if(player.getAttribute('src')!==url)player.src=url;}else{workspace.audio.delete(key);player.hidden=true;player.removeAttribute('src');player.load();}}
-    function showProductionLanguage(){const idea=ideaById.get(workspace.id),value=record();document.querySelectorAll('[data-studio-lang]').forEach(button=>button.setAttribute('aria-pressed',String(button.dataset.studioLang===workspace.lang)));editor.value=value.text;editor.dir=workspace.lang==='fa'?'rtl':'ltr';editor.lang=workspace.lang;$('narrationBadge').textContent=workspace.lang==='fa'?'فارسیِ گفتاری، با اعرابِ راهنما':'انگلیسیِ طبیعی';$('narrationHint').textContent=workspace.lang==='fa'?'هر بند یک صحنه است. متن، گفتاری و با اعرابِ واژه‌های حساس نوشته شده؛ تلفظِ صدای نهایی را گوش کن.':'این نسخه برای خواندنِ طبیعی نوشته شده. هر بند، یک صحنه با زمان‌بندیِ مستقل دارد.';$('speechRate').value=String(value.rate);$('audioDuration').value=value.duration?seconds(value.duration):'';$('productionStyle').value=value.style;$('productionTitle').textContent=idea.title;$('productionCopyFallback').hidden=true;attachPlayer();refreshProduction();}
+    function attachVideo(value=record()){
+      const meta=value.videoMeta,url=sharedVideoURL(meta),video=$('videoPlayer'),link=$('videoLink'),badge=$('videoBadge'),name=$('videoName');
+      if(url){
+        video.hidden=false;if(video.getAttribute('src')!==url)video.src=url;
+        link.hidden=false;link.href=url;badge.textContent='ویدیو آپلود شده';name.textContent=`فایل: ${meta.name}`;
+      }else{
+        video.pause();video.hidden=true;video.removeAttribute('src');video.load();
+        link.hidden=true;link.removeAttribute('href');badge.textContent='بدون ویدیو';name.textContent='';
+      }
+    }
+    async function trashIdea(id){
+      const idea=ideaById.get(id);if(!idea||!canEdit())return;
+      const versions=workspace.records[id]||{};
+      const audioPaths=[],videoPaths=[];
+      for(const lang of ['fa','en']){
+        const value=versions[lang];
+        if(value?.audioMeta?.path)audioPaths.push(value.audioMeta.path);
+        if(value?.videoMeta?.path)videoPaths.push(value.videoMeta.path);
+      }
+      if(!confirm(`فایل‌های صوتی و ویدیویی «${idea.title}» پاک شود و کارت به بخش زباله برود؟`))return;
+      cloud.uploading=true;updateOnlineControls();cloudStatus('در حال پاک کردن فایل‌ها و انتقال کارت به زباله…');
+      try{
+        await deleteStorageObjects(videoBucket,videoPaths);
+        await deleteStorageObjects(audioBucket,audioPaths);
+        const value=record(idea,'fa');
+        value.trashed=true;value.trashedAt=new Date().toISOString();
+        delete value.audioMeta;delete value.videoMeta;
+        const en=workspace.records[id]?.en;
+        if(en){delete en.audioMeta;delete en.videoMeta;}
+        if(studio.open&&workspace.id===id)studio.close();
+        persistWorkspace();renderBoards(true);
+        toast('فایل‌ها پاک شد و کارت به بخش زباله منتقل شد.');
+        cloud.uploading=false;await syncCloud();
+      }catch(error){
+        setProductionError(error.message);
+        cloudStatus('پاک کردن فایل‌ها کامل نشد؛ کارت به زباله منتقل نشد.');
+      }finally{cloud.uploading=false;updateOnlineControls();}
+    }
+    function showProductionLanguage(){const idea=ideaById.get(workspace.id),value=record();document.querySelectorAll('[data-studio-lang]').forEach(button=>button.setAttribute('aria-pressed',String(button.dataset.studioLang===workspace.lang)));editor.value=value.text;editor.dir=workspace.lang==='fa'?'rtl':'ltr';editor.lang=workspace.lang;$('narrationBadge').textContent=workspace.lang==='fa'?'فارسیِ گفتاری، با اعرابِ راهنما':'انگلیسیِ طبیعی';$('narrationHint').textContent=workspace.lang==='fa'?'هر بند یک صحنه است. متن، گفتاری و با اعرابِ واژه‌های حساس نوشته شده؛ تلفظِ صدای نهایی را گوش کن.':'این نسخه برای خواندنِ طبیعی نوشته شده. هر بند، یک صحنه با زمان‌بندیِ مستقل دارد.';$('speechRate').value=String(value.rate);$('audioDuration').value=value.duration?seconds(value.duration):'';$('productionStyle').value=value.style;$('productionTitle').textContent=idea.title;$('productionCopyFallback').hidden=true;attachPlayer();attachVideo(value);refreshProduction();}
     function openProduction(id){if(!ideaById.has(id))return;workspace.id=id;workspace.lang='fa';setProductionError();showProductionLanguage();if(!studio.open)studio.showModal();studio.scrollTop=0;document.body.classList.add('modal-open');updateOnlineControls();}
     function invalidateAudio(value){delete value.audioMeta;value.duration=null;value.ends=[];value.verified=[];const key=`${workspace.id}:${workspace.lang}`,audio=workspace.audio.get(key);if(audio){URL.revokeObjectURL(audio.url);workspace.audio.delete(key);}attachPlayer();$('audioDuration').value='';}
     function updateBoundary(index,raw){const value=record(),rows=timeline(value),time=number(raw);if(!value.duration){setProductionError('اول طولِ صدای نهایی را وارد کن یا فایلش را انتخاب کن.');return false;}if(index<0||index>=rows.length-1||!Number.isFinite(time)||time<=rows[index].start||time>=rows[index+1].end){setProductionError('زمانِ پایان باید بعد از شروعِ همین بخش و قبل از پایانِ بخشِ بعد باشد.');return false;}value.ends[index]=Math.round(time*1000)/1000;value.verified[index]=true;value.alignment='manual';delete value.importedSpeechRanges;refreshProduction();return true;}
@@ -1125,10 +1325,27 @@
         const currentValue=record(ideaById.get(id),lang);
         value.duration=Math.round(duration*1000)/1000;value.audioMeta={name:file.name,size:file.size,last_modified:file.lastModified,duration:Math.round(duration*1000)/1000,path};
         Object.assign(currentValue,value);workspace.audio.set(key,{url:sharedAudioURL(value.audioMeta)});
-        if(!sameReference)rebuildTiming(value);persistWorkspace();
-        if(workspace.id===id&&workspace.lang===lang){$('audioDuration').value=seconds(value.duration);attachPlayer();refreshProduction();toast(sameReference?'همان فایل وصل شد؛ مرزهای قبلی حفظ شدند.':'طولِ صدا خوانده شد؛ حالا پایانِ بندها را تنظیم کن.');}
+        if(!sameReference)rebuildTiming(value);persistWorkspace();renderBoards(true);
+        if(workspace.id===id&&workspace.lang===lang){$('audioDuration').value=seconds(value.duration);attachPlayer();refreshProduction();toast(sameReference?'همان فایل وصل شد؛ مرزهای قبلی حفظ شدند.':'صدا آپلود شد؛ کارت به بخش صدا گذاری شده منتقل شد.');}
         cloud.uploading=false;await syncCloud();
       }catch(error){setProductionError(error.message);cloudStatus('آپلود یا ثبت صدای آنلاین کامل نشد؛ دوباره تلاش کنید.');}finally{URL.revokeObjectURL(url);probe.removeAttribute('src');probe.load();cloud.uploading=false;updateOnlineControls();}
+    });
+    $('videoFile').addEventListener('change',async event=>{
+      const file=event.target.files?.[0];event.target.value='';if(!file)return;
+      if(!canEdit())return;
+      const id=workspace.id,lang=workspace.lang;
+      cloud.uploading=true;updateOnlineControls();cloudStatus('در حال آپلود ویدیو؛ صفحه را نبندید…');
+      try{
+        const {path,mime}=await uploadSharedVideo(file,id,lang);
+        const value=record(ideaById.get(id),lang);
+        value.videoMeta={name:file.name,size:file.size,last_modified:file.lastModified,path,mime};
+        persistWorkspace();
+        if(workspace.id===id&&workspace.lang===lang)attachVideo(value);
+        renderBoards(true);
+        toast('ویدیو آپلود شد؛ کارت به بخش ویدیو گذاری شده منتقل شد.');
+        cloud.uploading=false;await syncCloud();
+      }catch(error){setProductionError(error.message);cloudStatus('آپلود ویدیو کامل نشد؛ دوباره تلاش کنید.');}
+      finally{cloud.uploading=false;updateOnlineControls();}
     });
     function parseClock(value){const parts=value.replace(',','.').split(':').map(Number);if(parts.some(n=>!Number.isFinite(n)))return NaN;return parts.reduce((sum,n)=>sum*60+n,0);}
     function parseSRT(text){return text.replace(/^\uFEFF/,'').trim().split(/\r?\n\s*\r?\n/).map(block=>{const lines=block.split(/\r?\n/),at=lines.findIndex(line=>line.includes('-->'));if(at<0)throw new Error('ساختارِ فایلِ زیرنویس معتبر نیست.');const match=lines[at].match(/(\d{1,2}:\d{2}:\d{2}[,.]\d+)\s*-->\s*(\d{1,2}:\d{2}:\d{2}[,.]\d+)/);if(!match)throw new Error('زمانِ یکی از بخش‌های زیرنویس خوانده نشد.');return{start:parseClock(match[1]),end:parseClock(match[2]),text:lines.slice(at+1).join(' ').replace(/<[^>]+>/g,'').trim()};});}
@@ -1147,8 +1364,11 @@
     window.addEventListener('beforeunload',event=>{clearTimeout(workspace.saveTimer);if(workspace.id)persistWorkspace();if(cloud.pending.size||cloud.favoritePending.size||cloud.uploading){event.preventDefault();event.returnValue='';}});
     document.addEventListener('click',event=>{
       const target=event.target.closest('button,a[data-action]');if(!target)return;
-      if(target.dataset.category){const category=categoryById.get(target.dataset.category);openDialog({categoryId:category.id,query:search.value,style:['deep','inside'].includes(state.filter)?state.filter:null});return;}
-      if(target.dataset.filter){state.filter=target.dataset.filter;document.querySelectorAll('[data-filter]').forEach(button=>{const active=button.dataset.filter===state.filter;button.classList.toggle('active',active);button.setAttribute('aria-pressed',String(active));});renderCategories();return;}
+      if(target.dataset.boardTab){switchBoard(target.dataset.boardTab);return;}
+      if(target.dataset.boardRandom){randomBoard(target.dataset.boardRandom);return;}
+      if(target.dataset.boardClear){const board=target.dataset.boardClear;state.boardQueries[board]='';const input=document.getElementById('boardSearch-'+board);if(input)input.value='';renderBoard(board);return;}
+      if(target.dataset.trash){trashIdea(target.dataset.trash);return;}
+      if(target.dataset.category){const category=categoryById.get(target.dataset.category);openDialog({categoryId:category.id,style:['deep','inside'].includes(state.filter)?state.filter:null});return;}
       if(target.dataset.production){openProduction(target.dataset.production);return;}
       if(target.dataset.save){toggleFavorite(target.dataset.save);return;}
       if(target.dataset.copy){copyIdea(target.dataset.copy);return;}
@@ -1156,20 +1376,20 @@
         case 'favorites':openDialog({savedMode:true});break;
         case 'close':event.preventDefault();closeDialog();break;
         case 'random':randomIdea();break;
-        case 'featured':openDialog({categoryId:'light',focusIdea:'light-1'});break;
-        case 'clear-search':search.value='';renderCategories();search.focus();break;
-        case 'reset':search.value='';state.filter='all';document.querySelectorAll('[data-filter]').forEach(button=>{const active=button.dataset.filter==='all';button.classList.toggle('active',active);button.setAttribute('aria-pressed',String(active));});renderCategories();search.focus();break;
+        case 'featured':revealIdea(ideaById.get('light-1'));break;
+        case 'clear-search':{const input=document.getElementById('boardSearch-'+state.board);if(input){input.value='';state.boardQueries[state.board]='';renderBoard(state.board);input.focus();}break;}
+        case 'reset':{state.filter='all';const input=document.getElementById('boardSearch-'+state.board);if(input){input.value='';state.boardQueries[state.board]='';renderBoard(state.board);input.focus();}break;}
         case 'show-all':dialogSearch.value='';state.dialogStyle=null;renderIdeas();dialogSearch.focus();break;
         case 'dialog-random':{const idea=pick(filteredDialogIdeas());if(idea)spotlight(idea.id);break;}
         case 'export':exportFavorites();break;
       }
     });
-    search.addEventListener('input',renderCategories);dialogSearch.addEventListener('input',()=>{document.getElementById('copyFallback').hidden=true;renderIdeas();});
+    document.querySelectorAll('[data-board-search]').forEach(input=>input.addEventListener('input',()=>{state.boardQueries[input.dataset.boardSearch]=input.value;renderBoard(input.dataset.boardSearch);}));dialogSearch.addEventListener('input',()=>{document.getElementById('copyFallback').hidden=true;renderIdeas();});
     dialog.addEventListener('click',event=>{if(event.target===dialog){const rect=dialog.getBoundingClientRect();if(event.clientX<rect.left||event.clientX>rect.right||event.clientY<rect.top||event.clientY>rect.bottom)closeDialog();}});
     dialog.addEventListener('close',()=>{document.body.classList.toggle('modal-open',studio.open);document.getElementById('copyFallback').hidden=true;});
-    document.addEventListener('keydown',event=>{const typing=/input|textarea|select/i.test(document.activeElement?.tagName)||document.activeElement?.isContentEditable;if(event.key==='/'&&!typing){event.preventDefault();(studio.open?editor:dialog.open?dialogSearch:search).focus();}});
+    document.addEventListener('keydown',event=>{const typing=/input|textarea|select/i.test(document.activeElement?.tagName)||document.activeElement?.isContentEditable;if(event.key==='/'&&!typing){event.preventDefault();const target=studio.open?editor:dialog.open?dialogSearch:document.getElementById('boardSearch-'+state.board);target?.focus();}});
     window.addEventListener('offline',()=>{cloud.connected=false;updateOnlineControls();cloudStatus('اینترنت قطع است؛ ویرایش غیرفعال است. چیزی روی دستگاه ذخیره نمی‌شود.');});
-    document.getElementById('totalIdeas').textContent=fa(allIdeas.length);document.getElementById('totalCategories').textContent=fa(categories.length);updateCount();renderCategories();
+    document.getElementById('totalIdeas').textContent=fa(allIdeas.length);document.getElementById('totalCategories').textContent=fa(categories.length);updateCount();switchBoard('store');renderBoards(true);
     updateOnlineControls();syncCloud();
     setInterval(()=>{if(!document.hidden)syncCloud();},5000);
     window.addEventListener('online',syncCloud);
